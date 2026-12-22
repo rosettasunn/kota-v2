@@ -33,7 +33,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
         // Zero out default URLCache so HTTP responses never linger in RAM.
         URLCache.shared = URLCache(memoryCapacity: 0, diskCapacity: 0)
         NSApplication.shared.setActivationPolicy(.accessory)
-        NSApplication.shared.appearance = settings.appearance.nsAppearance
+        NSApplication.shared.appearance = NSAppearance(named: .darkAqua)
         signal(SIGPIPE, SIG_IGN)
 
         PulseStorage.removeSupersededFiles()
@@ -46,9 +46,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
 
         settings.onMenuBarIconChange = { [weak self] in
             self?.showMenuBarReading()
-        }
-        settings.onAppearanceChange = { [weak self] in
-            self?.applyAppearance()
         }
         settings.onChange = { [weak self] change in
             self?.settingsChanged(change)
@@ -64,14 +61,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
                 showProviderSelection(providers: settings.suggestedProviders, isInitial: false)
             }
         }
-        MemoryReclaimer.scheduleReclaim(delay: 2.0, followUp: 7.0)
-    }
-
-    private func applyAppearance() {
-        let appearance = settings.appearance.nsAppearance
-        NSApplication.shared.appearance = appearance
-        popover?.appearance = appearance
-        settingsWindow?.applyAppearance()
+        MemoryReclaimer.scheduleReclaim(delay: 3.0, followUp: 12.0)
     }
 
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
@@ -207,7 +197,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
         popover.behavior = .transient
         popover.animates = true
         popover.delegate = self
-        popover.appearance = settings.appearance.nsAppearance
+        popover.appearance = NSAppearance(named: .darkAqua)
 
         let root = MenuDashboard(
             store: store,

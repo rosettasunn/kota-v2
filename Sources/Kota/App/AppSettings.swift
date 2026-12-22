@@ -3,39 +3,6 @@ import AppKit
 import Foundation
 import Observation
 
-/// App-wide appearance preference: follow macOS system, force Light, or force Dark.
-enum AppAppearance: String, CaseIterable, Identifiable, Sendable {
-    case system
-    case light
-    case dark
-
-    var id: String { rawValue }
-
-    var title: String {
-        switch self {
-        case .system: .localized("System")
-        case .light: .localized("Light")
-        case .dark: .localized("Dark")
-        }
-    }
-
-    var next: AppAppearance {
-        switch self {
-        case .system: .light
-        case .light: .dark
-        case .dark: .system
-        }
-    }
-
-    @MainActor var nsAppearance: NSAppearance? {
-        switch self {
-        case .system: nil
-        case .light: NSAppearance(named: .aqua)
-        case .dark: NSAppearance(named: .darkAqua)
-        }
-    }
-}
-
 /// Compact, user-facing preferences persisted in `UserDefaults`.
 @Observable
 final class AppSettings {
@@ -61,7 +28,6 @@ final class AppSettings {
         static let menuBarAccount = "settings.menuBarAccount"
         static let menuBarStyle = "settings.menuBarStyle"
         static let language = "settings.language"
-        static let appearance = "settings.appearance"
         static let displayCurrency = "settings.displayCurrency"
         static let manualExchangeRates = "settings.manualExchangeRates"
         static let showsRemaining = "settings.showsRemaining"
@@ -82,7 +48,6 @@ final class AppSettings {
     var onChange: ((UsageChange) -> Void)?
     var onMenuBarIconChange: (() -> Void)?
     var onDockIconChange: (() -> Void)?
-    var onAppearanceChange: (() -> Void)?
 
     var showsDockIconInSettings: Bool {
         didSet {
@@ -123,14 +88,6 @@ final class AppSettings {
             defaults.set(language.rawValue, forKey: Key.language)
             onChange?(.all)
             onMenuBarIconChange?()
-        }
-    }
-
-    var appearance: AppAppearance {
-        didSet {
-            guard appearance != oldValue else { return }
-            defaults.set(appearance.rawValue, forKey: Key.appearance)
-            onAppearanceChange?()
         }
     }
 
@@ -255,7 +212,6 @@ final class AppSettings {
         menuBarAccount: String? = nil,
         menuBarStyle: MenuBarStyle = .figure,
         language: AppLanguage = .system,
-        appearance: AppAppearance = .system,
         showsRemaining: Bool = false,
         usageBarStyle: UsageBarStyle = .default,
         refreshInterval: RefreshInterval = .default,
@@ -275,7 +231,6 @@ final class AppSettings {
         self.menuBarAccount = menuBarAccount
         self.menuBarStyle = menuBarStyle
         self.language = language
-        self.appearance = appearance
         self.showsRemaining = showsRemaining
         self.usageBarStyle = usageBarStyle
         self.refreshInterval = refreshInterval
@@ -304,7 +259,6 @@ final class AppSettings {
         }
 
         let language = defaults.string(forKey: Key.language).flatMap(AppLanguage.init(rawValue:)) ?? .system
-        let appearance = defaults.string(forKey: Key.appearance).flatMap(AppAppearance.init(rawValue:)) ?? .system
         let interval = defaults.object(forKey: Key.refreshInterval) != nil
             ? (RefreshInterval(rawValue: defaults.integer(forKey: Key.refreshInterval)) ?? .default)
             : .default
@@ -318,7 +272,6 @@ final class AppSettings {
             menuBarAccount: defaults.string(forKey: Key.menuBarAccount),
             menuBarStyle: menuBarStyle,
             language: language,
-            appearance: appearance,
             showsRemaining: defaults.bool(forKey: Key.showsRemaining),
             usageBarStyle: barStyle,
             refreshInterval: interval,

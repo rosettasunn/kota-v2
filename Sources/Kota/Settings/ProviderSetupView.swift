@@ -79,7 +79,7 @@ struct ProviderSetupView: View {
             .padding(.bottom, 18)
         }
         .background(NativeVisualEffect(material: .popover, blendingMode: .behindWindow, state: .active))
-        .preferredColorScheme(settings.appearance.colorScheme)
+        .preferredColorScheme(.dark)
         .frame(minWidth: 620, minHeight: 480)
         .id(settings.language)
     }

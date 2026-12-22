@@ -2,12 +2,11 @@
 import AppKit
 import SwiftUI
 
-/// Apple-native macOS minimalist design tokens and lightweight SwiftUI primitives.
+/// Apple-native macOS dark minimalist design tokens and lightweight SwiftUI primitives.
 ///
-/// Built around neutral Zinc Light/Dark surfaces, ultra-subtle hairlines (`black/8%`
-/// and `white/9%`), emerald/amber/rose semantic quota bars,
-/// low-saturation brand micro-glow distribution bars, smooth cubic Bezier sparklines,
-/// and native `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+/// Built around neutral dark Zinc surfaces, ultra-subtle hairlines (`white/9%`),
+/// emerald/amber/rose semantic quota bars, low-saturation brand micro-glow distribution
+/// bars, smooth cubic Bezier sparklines, and native `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 enum PulseTheme {
     enum Radius {
         static let xs: CGFloat = 6
@@ -49,71 +48,63 @@ enum PulseTheme {
     }
 
     enum NSColors {
-        // Unified transparent/translucent layering over native macOS frosted glass.
+        // Unified dark translucent layering over native macOS frosted glass.
         static let canvas = NSColor.clear
-        static let shell = adaptive(light: 0xFFFFFF, lightAlpha: 0.72, dark: 0x18181B, darkAlpha: 0.72)
+        static let shell = p3(0x18181B, alpha: 0.72)
         static let card = NSColor.clear
         static let surface = NSColor.clear
-        static let surfaceHover = adaptive(light: 0x000000, lightAlpha: 0.06, dark: 0xFFFFFF, darkAlpha: 0.09)
-        static let codeBg = adaptive(light: 0x000000, lightAlpha: 0.05, dark: 0xFFFFFF, darkAlpha: 0.06)
+        static let surfaceHover = p3(0xFFFFFF, alpha: 0.09)
+        static let codeBg = p3(0xFFFFFF, alpha: 0.06)
 
-        static let border = adaptive(light: 0x000000, lightAlpha: 0.09, dark: 0xFFFFFF, darkAlpha: 0.11)
-        static let surfaceBorder = adaptive(light: 0x000000, lightAlpha: 0.07, dark: 0xFFFFFF, darkAlpha: 0.09)
-        static let divider = adaptive(light: 0x000000, lightAlpha: 0.08, dark: 0xFFFFFF, darkAlpha: 0.09)
-        static let borderHover = adaptive(light: 0x000000, lightAlpha: 0.16, dark: 0xFFFFFF, darkAlpha: 0.18)
+        static let border = p3(0xFFFFFF, alpha: 0.11)
+        static let surfaceBorder = p3(0xFFFFFF, alpha: 0.09)
+        static let divider = p3(0xFFFFFF, alpha: 0.09)
+        static let borderHover = p3(0xFFFFFF, alpha: 0.18)
 
-        static let segBg = adaptive(light: 0x000000, lightAlpha: 0.06, dark: 0xFFFFFF, darkAlpha: 0.08)
-        static let segBorder = adaptive(light: 0x000000, lightAlpha: 0.06, dark: 0xFFFFFF, darkAlpha: 0.08)
-        static let segActive = adaptive(light: 0xFFFFFF, lightAlpha: 0.78, dark: 0xFFFFFF, darkAlpha: 0.18)
+        static let segBg = p3(0xFFFFFF, alpha: 0.08)
+        static let segBorder = p3(0xFFFFFF, alpha: 0.08)
+        static let segActive = p3(0xFFFFFF, alpha: 0.18)
 
-        static let track = adaptive(light: 0x000000, lightAlpha: 0.12, dark: 0xFFFFFF, darkAlpha: 0.16)
+        static let track = p3(0xFFFFFF, alpha: 0.16)
 
-        static let text = adaptive(light: 0x18181B, dark: 0xF4F4F5)
-        static let textSecondary = adaptive(light: 0x3F3F46, dark: 0xE4E4E7)
-        static let muted = adaptive(light: 0x71717A, dark: 0xA1A1AA)
-        static let subtle = adaptive(light: 0xA1A1AA, dark: 0x71717A)
+        static let text = p3(0xF4F4F5)
+        static let textSecondary = p3(0xE4E4E7)
+        static let muted = p3(0xA1A1AA)
+        static let subtle = p3(0x71717A)
 
-        static let primary = adaptive(light: 0x18181B, dark: 0xF4F4F5)
-        static let onPrimary = adaptive(light: 0xFFFFFF, dark: 0x09090B)
+        static let primary = p3(0xF4F4F5)
+        static let onPrimary = p3(0x09090B)
 
-        static let healthyBar = adaptive(light: 0x10B981, dark: 0x34D399)
-        static let amberBar = adaptive(light: 0xF59E0B, dark: 0xFBBF24)
-        static let roseBar = adaptive(light: 0xF43F5E, dark: 0xFB7185)
-        static let roseDeep = adaptive(light: 0xBE123C, dark: 0xE11D48)
+        static let healthyBar = p3(0x34D399)
+        static let amberBar = p3(0xFBBF24)
+        static let roseBar = p3(0xFB7185)
+        static let roseDeep = p3(0xE11D48)
 
-        static let emeraldText = adaptive(light: 0x047857, dark: 0x34D399)
-        static let emeraldBg = adaptive(light: 0xECFDF5, lightAlpha: 1.0, dark: 0x10B981, darkAlpha: 0.12)
-        static let emeraldDot = adaptive(light: 0x10B981, dark: 0x34D399)
+        static let emeraldText = p3(0x34D399)
+        static let emeraldBg = p3(0x10B981, alpha: 0.12)
+        static let emeraldDot = p3(0x34D399)
 
-        static let amberText = adaptive(light: 0xB45309, dark: 0xFBBF24)
-        static let amberBg = adaptive(light: 0xFFFBEB, lightAlpha: 1.0, dark: 0xF59E0B, darkAlpha: 0.15)
+        static let amberText = p3(0xFBBF24)
+        static let amberBg = p3(0xF59E0B, alpha: 0.15)
 
-        static let roseText = adaptive(light: 0xE11D48, dark: 0xFB7185)
-        static let roseBg = adaptive(light: 0xFFF1F2, lightAlpha: 1.0, dark: 0xF43F5E, darkAlpha: 0.15)
+        static let roseText = p3(0xFB7185)
+        static let roseBg = p3(0xF43F5E, alpha: 0.15)
 
-        static let infoText = adaptive(light: 0x2563EB, dark: 0x60A5FA)
-        static let infoBg = adaptive(light: 0xEFF6FF, lightAlpha: 1.0, dark: 0x3B82F6, darkAlpha: 0.14)
+        static let infoText = p3(0x60A5FA)
+        static let infoBg = p3(0x3B82F6, alpha: 0.14)
 
-        static let sparkStroke = adaptive(light: 0x10B981, dark: 0x34D399)
-        static let shadow = adaptive(light: 0x000000, lightAlpha: 0.06, dark: 0x000000, darkAlpha: 0.32)
+        static let sparkStroke = p3(0x34D399)
+        static let shadow = p3(0x000000, alpha: 0.32)
 
-        static func adaptive(
-            light: UInt32, lightAlpha: CGFloat = 1,
-            dark: UInt32, darkAlpha: CGFloat = 1
-        ) -> NSColor {
-            NSColor(name: nil) { appearance in
-                let isLight = appearance.bestMatch(from: [.aqua, .darkAqua]) == .aqua
-                let hex = isLight ? light : dark
-                let alpha = isLight ? lightAlpha : darkAlpha
-                // Use Display-P3 (native Apple display color space) so CoreGraphics
-                // skips allocating extra 352KB sRGB->P3 ColorSync LUTs per transform.
-                return NSColor(
-                    displayP3Red: CGFloat((hex >> 16) & 0xFF) / 255,
-                    green: CGFloat((hex >> 8) & 0xFF) / 255,
-                    blue: CGFloat(hex & 0xFF) / 255,
-                    alpha: alpha
-                )
-            }
+        private static func p3(_ hex: UInt32, alpha: CGFloat = 1) -> NSColor {
+            // Use Display-P3 (native Apple display color space) so CoreGraphics
+            // skips allocating extra 352KB sRGB->P3 ColorSync LUTs per transform.
+            NSColor(
+                displayP3Red: CGFloat((hex >> 16) & 0xFF) / 255,
+                green: CGFloat((hex >> 8) & 0xFF) / 255,
+                blue: CGFloat(hex & 0xFF) / 255,
+                alpha: alpha
+            )
         }
     }
 
@@ -400,7 +391,6 @@ struct SparklineView: View {
     let points: [Point]
     var onHover: (Point?) -> Void = { _ in }
 
-    @Environment(\.colorScheme) private var colorScheme
     @State private var hoveredIndex: Int?
 
     private let padX: CGFloat = 4
@@ -412,7 +402,6 @@ struct SparklineView: View {
             let h = max(proxy.size.height, 1)
             let coords = coordinates(in: CGSize(width: w, height: h))
             let stroke = PulseTheme.Color.sparkStroke
-            let isDark = colorScheme == .dark
 
             ZStack(alignment: .topLeading) {
                 if coords.count >= 2 {
@@ -420,7 +409,7 @@ struct SparklineView: View {
                         .fill(
                             LinearGradient(
                                 colors: [
-                                    stroke.opacity(isDark ? 0.22 : 0.14),
+                                    stroke.opacity(0.22),
                                     stroke.opacity(0),
                                 ],
                                 startPoint: .top,
@@ -659,16 +648,6 @@ struct QuotaMeterRow: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(title)
         .accessibilityValue([valueText, subtitle].compactMap { $0 }.joined(separator: ". "))
-    }
-}
-
-extension AppAppearance {
-    var colorScheme: ColorScheme? {
-        switch self {
-        case .system: nil
-        case .light: .light
-        case .dark: .dark
-        }
     }
 }
 

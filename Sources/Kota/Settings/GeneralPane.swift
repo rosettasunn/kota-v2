@@ -137,24 +137,6 @@ struct GeneralPane: View {
                 SettingsRowDivider()
 
                 SettingsRow(
-                    String.localized("Appearance")
-                ) {
-                    Picker("", selection: Binding(
-                        get: { settings.appearance },
-                        set: { settings.appearance = $0 }
-                    )) {
-                        ForEach(AppAppearance.allCases) { mode in
-                            Text(mode.title).tag(mode)
-                        }
-                    }
-                    .labelsHidden()
-                    .pickerStyle(.menu)
-                    .frame(maxWidth: SettingsLayout.controlWidth, alignment: .trailing)
-                }
-
-                SettingsRowDivider()
-
-                SettingsRow(
                     String.localized("Interface language"),
                     subtitle: String.localized("Takes effect right away.")
                 ) {

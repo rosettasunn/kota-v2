@@ -74,14 +74,6 @@ struct MenuDashboard: View {
         }
     }
 
-    private var appearanceSymbol: PulseSymbol {
-        switch settings.appearance {
-        case .system: .circleHalf
-        case .light: .sunMax
-        case .dark: .moon
-        }
-    }
-
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             topHeader
@@ -104,7 +96,7 @@ struct MenuDashboard: View {
         .frame(width: Self.width, alignment: .leading)
         .fixedSize(horizontal: false, vertical: true)
         .foregroundStyle(PulseTheme.Color.text)
-        .preferredColorScheme(settings.appearance.colorScheme)
+        .preferredColorScheme(.dark)
         .onGeometryChange(for: CGSize.self) { $0.size } action: { onResize($0) }
         .onAppear {
             if settings.readsTokenSpend, model.glance == nil {
@@ -141,13 +133,6 @@ struct MenuDashboard: View {
             }
 
             HStack(spacing: 1) {
-                PulseIconButton(
-                    symbol: appearanceSymbol,
-                    help: "\(String.localized("Appearance")): \(settings.appearance.title)",
-                    iconSize: 11,
-                    frameSize: 20,
-                    action: { settings.appearance = settings.appearance.next }
-                )
                 if settings.readsTokenSpend {
                     PulseIconButton(
                         symbol: .chartBar,

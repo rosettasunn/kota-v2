@@ -18,7 +18,7 @@ final class ProviderSetupWindowController {
         window.isOpaque = false
         window.backgroundColor = .windowBackgroundColor
         window.titlebarAppearsTransparent = false
-        window.appearance = settings.appearance.nsAppearance
+        window.appearance = NSAppearance(named: .darkAqua)
         window.isReleasedWhenClosed = false
         window.onClose = { [weak self, weak window] in
             DispatchQueue.main.async { [weak self, weak window] in

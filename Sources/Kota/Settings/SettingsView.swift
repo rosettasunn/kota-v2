@@ -82,7 +82,7 @@ struct SettingsView: View {
         }
         .background(NativeVisualEffect(material: .popover, blendingMode: .behindWindow, state: .active))
         .foregroundStyle(PulseTheme.Color.text)
-        .preferredColorScheme(settings.appearance.colorScheme)
+        .preferredColorScheme(.dark)
         .id(settings.language)
         .frame(minWidth: 720, minHeight: 480)
     }

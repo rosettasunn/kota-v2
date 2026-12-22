@@ -146,9 +146,11 @@ actor AgentLedgers {
                 if !ledger.days.isEmpty { result.ledgers[agent] = ledger }
             } else {
                 let url = cacheDirectory.map { AgentCache.file(for: agent, directory: $0) }
-                if let cached = AgentCache.load(agent, at: url), !cached.ledger.days.isEmpty {
-                    result.ledgers[agent] = cached.ledger
+                let loaded: UsageLedger? = autoreleasepool {
+                    guard let cached = AgentCache.load(agent, at: url), !cached.ledger.days.isEmpty else { return nil }
+                    return cached.ledger
                 }
+                if let loaded { result.ledgers[agent] = loaded }
             }
         }
         MemoryReclaimer.reclaim()
@@ -160,12 +162,12 @@ actor AgentLedgers {
     func ensureGlance() async -> MenuSpendGlance? {
         if let existing = MenuSpendGlance.load() { return existing }
         let snapshot = await cachedOnlySnapshot()
+        await transcriptReader.releaseMemory()
+        releaseMemory()
+        MemoryReclaimer.scheduleReclaim(delay: 0.3, followUp: 2.0)
         guard !snapshot.ledgers.isEmpty else { return nil }
         let glance = MenuSpendGlance.build(from: snapshot.ledgers)
         MenuSpendGlance.save(glance)
-        await transcriptReader.releaseMemory()
-        releaseMemory()
-        MemoryReclaimer.scheduleReclaim(delay: 0.3, followUp: 1.5)
         return glance
     }
 

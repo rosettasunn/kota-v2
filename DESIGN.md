@@ -4,7 +4,8 @@ Kota uses a flat, Apple-native translucent macOS design system defined in [Pulse
 
 ## Surfaces & Hierarchy
 
-- Window & popover backing: `NativeVisualEffect(material: .popover, blendingMode: .behindWindow, state: .active)`.
+- **Appearance:** Locked to dark mode (`NSAppearance(named: .darkAqua)` / `.preferredColorScheme(.dark)`). No light theme or appearance toggle exists.
+- **Window & popover backing:** `NativeVisualEffect(material: .popover, blendingMode: .behindWindow, state: .active)`.
 - `canvas`, `card`, and `surface` are `.clear`. Visual separation uses 1pt `PulseTheme.Color.divider` (`SettingsRowDivider` / `.pulseCard()`) — no nested card boxes or drop shadows.
 - Tooltips (`ChartHoverOverlay`) use `.regularMaterial`, `PulseTheme.Radius.xs` continuous corners, and a 1pt `PulseTheme.Color.border` hairline.
 
@@ -13,7 +14,7 @@ Kota uses a flat, Apple-native translucent macOS design system defined in [Pulse
 - **Text:** `PulseTheme.Color.text`, `textSecondary`, `muted`, `subtle`.
 - **Dividers & tracks:** `divider`, `border`, `surfaceBorder`, `borderHover`, `track`.
 - **Semantic status & charts:**
-  - Healthy / default chart series: `healthyBar` / `sparkStroke` (Emerald: light `#10B981`, dark `#34D399`).
+  - Healthy / default chart series: `healthyBar` / `sparkStroke` (Emerald `#34D399`).
   - Caution (`>= 50%`): `amberBar` / `amberText` / `amberBg`.
   - Warning (`>= warningThreshold`): `roseBar` / `roseText` / `roseBg`.
   - Exhausted (`isSpent`): `roseDeep`.

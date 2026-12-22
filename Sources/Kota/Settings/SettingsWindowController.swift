@@ -38,10 +38,6 @@ final class SettingsWindowController {
         NSApp.activate(ignoringOtherApps: true)
     }
 
-    func applyAppearance() {
-        window?.appearance = settings.appearance.nsAppearance
-    }
-
     private func makeWindow() -> SettingsWindow {
         let window = SettingsWindow(
             contentRect: NSRect(x: 0, y: 0, width: 840, height: 610),
@@ -54,7 +50,7 @@ final class SettingsWindowController {
         window.isOpaque = false
         window.backgroundColor = .windowBackgroundColor
         window.titlebarAppearsTransparent = false
-        window.appearance = settings.appearance.nsAppearance
+        window.appearance = NSAppearance(named: .darkAqua)
         window.isReleasedWhenClosed = false
         dock.track(window)
         window.onClose = { [weak self, weak window] in
