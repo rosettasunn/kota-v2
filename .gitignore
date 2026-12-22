@@ -1,6 +1,8 @@
 .DS_Store
-/build/
-/artwork/
+.build/
+build/
+build.noindex/
+artwork/
 *.app/
 *.xcresult/
 *.zip

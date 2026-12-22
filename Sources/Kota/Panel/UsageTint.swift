@@ -1,0 +1,169 @@
+// Copyright (c) 2026 qunqin24. Licensed under the Apache License, Version 2.0.
+import AppKit
+import SwiftUI
+
+extension UsageWindow {
+    /// Colour for how much of a limit is gone.
+    ///
+    /// Colour here means one thing only: how close this limit is to running out.
+    /// Brand colours were dropped because they read as a status (Claude Code's
+    /// orange-red looked like a warning at 3% used).
+    /// **No default for `warningAt`.** Where red begins is a setting now, and
+    /// a default here is how one ring on the panel comes to disagree with the
+    /// one beside it — silently, and only for whoever moved the figure.
+    func tint(warningAt: Double) -> Color {
+        UsageTint.color(for: usedFraction, isSpent: isSpent, warningAt: warningAt)
+    }
+}
+
+/// Where the ring turns red.
+///
+/// A short list rather than a slider: this is the one step in the colour
+/// language that means "pay attention", and a figure somebody nudged to 73 is
+/// not a clearer signal than one they picked. Every option sits above
+/// `UsageTint.cautionThreshold`, so moving this one never has to push the
+/// yellow step out of its way.
+enum WarningThreshold: Int, CaseIterable, Identifiable, Sendable {
+    case sixty = 60
+    case seventy = 70
+    case seventyFive = 75
+    case eighty = 80
+    case eightyFive = 85
+    case ninety = 90
+
+    static let `default` = WarningThreshold.seventyFive
+
+    var id: Int { rawValue }
+    var fraction: Double { Double(rawValue) / 100 }
+
+    /// Not run through `localized` — see `AlertThreshold.title` for why a bare
+    /// percentage is not a sentence.
+    var title: String { "\(rawValue)%" }
+}
+
+enum UsageTint {
+    /// Comfortable below this.
+    static let cautionThreshold = 0.5
+    /// Getting tight above this, unless somebody has moved it. The shipped
+    /// default, and the fallback anywhere the setting has not reached.
+    static let warningThreshold = WarningThreshold.default.fraction
+
+    /// Spent is its own state, not just "more red". Being blocked and being
+    /// nearly out call for different reactions, and at ring size a fourth hue
+    /// would just read as the third — so this one is darker *and* the figure
+    /// beside the ring changes colour too.
+    ///
+    /// **`isSpent` is the caller's verdict** (`UsageWindow.isSpent`), not
+    /// worked out again here from the fraction: a limit the provider calls
+    /// usable at 100% is drawn red, not spent.
+    static func color(for usedFraction: Double, isSpent: Bool, warningAt: Double) -> Color {
+        if isSpent { return .pulseExhausted }
+
+        switch usedFraction {
+        case ..<cautionThreshold: return .pulseGood
+        case ..<warningAt: return .pulseCaution
+        default: return .pulseWarning
+        }
+    }
+
+    static func isSpent(_ window: UsageWindow?) -> Bool {
+        window?.isSpent ?? false
+    }
+}
+
+/// A colour someone has chosen for one account's ring, stored as hex.
+///
+/// **The default is no colour at all**, and should stay that way: a fixed hue
+/// takes away the reading of how much of a limit is gone. Off unless asked for.
+///
+/// A spent limit still shows the spent colour whatever is chosen. Being
+/// blocked is not a matter of taste.
+///
+/// Free rather than a fixed palette; `RingTint.suggestions` is only a starting point.
+enum RingTint {
+    /// A few that read at ring size on both surfaces, offered as a start.
+    static let suggestions: [Color] = [
+        Color(red: 0.25, green: 0.60, blue: 1.00),
+        Color(red: 0.70, green: 0.50, blue: 1.00),
+        Color(red: 1.00, green: 0.44, blue: 0.72),
+        Color(red: 1.00, green: 0.56, blue: 0.20),
+        Color(red: 0.20, green: 0.82, blue: 0.82),
+    ]
+
+    /// The colour a stored value means, or nil for "colour it by usage".
+    ///
+    /// Accepts the eight names the first version of this stored, so a choice
+    /// made before it became a colour well is not silently dropped.
+    static func color(from stored: String?) -> Color? {
+        guard let stored, !stored.isEmpty else { return nil }
+        if let named = legacy[stored] { return named }
+        return Color(hex: stored)
+    }
+
+    private static let legacy: [String: Color] = [
+        "blue": Color(red: 0.25, green: 0.60, blue: 1.00),
+        "purple": Color(red: 0.70, green: 0.50, blue: 1.00),
+        "pink": Color(red: 1.00, green: 0.44, blue: 0.72),
+        "red": .pulseWarning,
+        "orange": Color(red: 1.00, green: 0.56, blue: 0.20),
+        "yellow": .pulseCaution,
+        "green": .pulseGood,
+        "teal": Color(red: 0.20, green: 0.82, blue: 0.82),
+    ]
+}
+
+extension Color {
+    /// "#RRGGBB", which is what a chosen colour is stored as.
+    ///
+    /// Converted through sRGB explicitly: a colour picked in another space
+    /// answers its components in that space, and the numbers would not survive
+    /// a round trip.
+    var hexString: String? {
+        guard let srgb = NSColor(self).usingColorSpace(.sRGB) else { return nil }
+        return String(
+            format: "#%02X%02X%02X",
+            Int((srgb.redComponent * 255).rounded()),
+            Int((srgb.greenComponent * 255).rounded()),
+            Int((srgb.blueComponent * 255).rounded())
+        )
+    }
+
+    init?(hex: String) {
+        var text = hex.trimmingCharacters(in: .whitespaces)
+        if text.hasPrefix("#") { text.removeFirst() }
+        guard text.count == 6, let value = UInt32(text, radix: 16) else { return nil }
+
+        self.init(
+            .sRGB,
+            red: Double((value >> 16) & 0xFF) / 255,
+            green: Double((value >> 8) & 0xFF) / 255,
+            blue: Double(value & 0xFF) / 255
+        )
+    }
+}
+
+extension Color {
+    /// Semantic quota palette: emerald when healthy,
+    /// warm amber when getting tight, coral rose near limit, deep crimson when spent.
+    static let pulseGood = PulseTheme.Color.healthyBar
+    static let pulseCaution = PulseTheme.Color.amberBar
+    static let pulseWarning = PulseTheme.Color.roseBar
+    static let pulseExhausted = PulseTheme.Color.roseDeep
+}
+
+/// How full a limit has to be before the panel draws it in the warning colour.
+///
+/// Through the environment rather than the initializers: every ring, bar and
+/// figure must agree on this one number, and another argument would push
+/// `UsageRingView`'s initializer past the compiler's type-checking budget. It is
+/// not a layout input, so it does not belong in `PanelMetrics`.
+private struct UsageWarningThresholdKey: EnvironmentKey {
+    static let defaultValue = UsageTint.warningThreshold
+}
+
+extension EnvironmentValues {
+    var usageWarningThreshold: Double {
+        get { self[UsageWarningThresholdKey.self] }
+        set { self[UsageWarningThresholdKey.self] = newValue }
+    }
+}

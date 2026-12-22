@@ -1,0 +1,1434 @@
+"Runs dim usage --json with the CLI's saved login. Pulse does not read or store its credentials." = "Runs dim usage --json with the CLI's saved login. Pulse does not read or store its credentials.";
+"Uses the login saved by dim auth login." = "Uses the login saved by dim auth login.";
+
+/* Menu bar */
+"Settings…" = "Settings…";
+"Enter code %@ on GitHub" = "Enter code %@ on GitHub";
+"Copied to clipboard. Waiting for GitHub…" = "Copied to clipboard. Waiting for GitHub…";
+"Open GitHub" = "Open GitHub";
+"Signed in" = "Signed in";
+"Sign in with GitHub to read your Copilot quota." = "Sign in with GitHub to read your Copilot quota.";
+"Sign in with GitHub…" = "Sign in with GitHub…";
+"Monitor this service" = "Monitor this service";
+"Couldn't update Claude Code's settings." = "Couldn't update Claude Code's settings.";
+"%@ wasn't found in Applications." = "%@ wasn't found in Applications.";
+"Copied “%@”. Run it in Terminal." = "Copied “%@”. Run it in Terminal.";
+"Menu bar" = "Menu bar";
+"Now: %@ min" = "Now: %@ min";
+"Couldn't save the key." = "Couldn't save the key.";
+"Sign-in failed." = "Sign-in failed.";
+"Quit Pulse" = "Quit Kota";
+
+/* Settings window */
+"Pulse Settings" = "Kota Settings";
+"Panel" = "Panel";
+"Application" = "Application";
+"General" = "General";
+"Appearance" = "Appearance";
+"Rings and figures" = "Rings and figures";
+"Position and behavior" = "Position and behaviour";
+"Network and refresh" = "Network and refresh";
+"Figures" = "Figures";
+"Rings" = "Rings";
+"Providers" = "Providers";
+"About" = "About";
+
+/* Connection diagnostics and developer integrations */
+"Sign in again…" = "Sign in again…";
+"Edit credential" = "Edit credential";
+"Connect status line" = "Connect status line";
+"Open %@" = "Open %@";
+"Copy login command" = "Copy login command";
+"Retry" = "Retry";
+"Setup help" = "Setup help";
+"Connection diagnostics" = "Connection diagnostics";
+"Latest check" = "Latest check";
+"Expanded" = "Expanded";
+"Collapsed" = "Collapsed";
+"No completed check since launch." = "No completed check since launch.";
+"Checked at" = "Checked at";
+"Last successful reading" = "Last successful reading";
+"Displayed figures" = "Displayed figures";
+"Showing a saved reading; its original source is retained." = "Showing a saved reading; its original source is retained.";
+"Source not recorded" = "Source not recorded";
+"Route checks" = "Route checks";
+"Next step" = "Next step";
+"Share diagnostics" = "Share diagnostics";
+"Only source, status and timestamps; no account details or secrets." = "Only source, status and timestamps; no account details or secrets.";
+"Copied" = "Copied";
+"Copy diagnostics" = "Copy diagnostics";
+"Not recorded" = "Not recorded";
+"Read cached usage" = "Read cached usage";
+"Prints Pulse's saved readings without fetching or opening credentials." = "Prints Pulse's saved readings without fetching or opening credentials.";
+"Copy command" = "Copy command";
+"Developer kit" = "Developer kit";
+"Raycast extension, tmux and shell status, and a sketchybar plugin." = "Raycast extension, tmux and shell status, and a sketchybar plugin.";
+"Export integration files…" = "Export integration files…";
+"Installation guide" = "Installation guide";
+"Open an account" = "Open an account";
+"Account link" = "Account link";
+"Opens this account's settings in the installed Pulse app." = "Opens this account's settings in the installed Pulse app.";
+"Copy link" = "Copy link";
+"Open from terminal" = "Open from terminal";
+"Keep Pulse running to update the cache. Every reading includes its age." = "Keep Pulse running to update the cache. Every reading includes its age.";
+"Integration files weren't found. Open the installation guide." = "Integration files weren't found. Open the installation guide.";
+"Export" = "Export";
+"Pulse Integrations already exists here. Choose another folder." = "Pulse Integrations already exists here. Choose another folder.";
+"Integration files exported." = "Integration files exported.";
+"Couldn't export integration files. Choose a writable folder." = "Couldn't export integration files. Choose a writable folder.";
+"Connected. Use Claude Code to send a new reading." = "Connected. Use Claude Code to send a new reading.";
+"Couldn't connect the status line. Open setup help." = "Couldn't connect the status line. Open setup help.";
+"Copied — run %@ in your terminal, then retry." = "Copied — run %@ in your terminal, then retry.";
+"Couldn't find %@. Open setup help." = "Couldn't find %@. Open setup help.";
+"Couldn't open %@. Open setup help." = "Couldn't open %@. Open setup help.";
+"Developer integrations" = "Developer integrations";
+"Skipped: the desktop account does not match." = "Skipped: the desktop account does not match.";
+"Reading received" = "Reading received";
+"Older reading received" = "Older reading received";
+"Desktop app session" = "Desktop app session";
+"Codex app server" = "Codex app server";
+"Local language server" = "Local language server";
+"Signed-in web page" = "Signed-in web page";
+"The app's saved plan" = "The app's saved plan";
+
+"Floating panel" = "Floating panel";
+"Show floating panel" = "Show floating panel";
+"The usage rail at the edge of the screen." = "The usage rail at the edge of the screen.";
+"Hide in full screen" = "Hide in full screen";
+"Keep the floating panel out of full-screen apps." = "Keep the floating panel out of full-screen apps.";
+"Hide from screenshots" = "Hide from screenshots";
+"Screenshot tools that support it leave the floating panel out. Recordings and screen sharing may still show it." = "Screenshot tools that support it leave the floating panel out. Recordings and screen sharing may still show it.";
+"Follow the active display" = "Follow the active display";
+"With more than one display, the rail moves to the one the pointer is on." = "With more than one display, the rail moves to the one the pointer is on.";
+"Snap to screen edges" = "Snap to screen edges";
+"Near an edge, the rail docks and runs along it." = "Near an edge, the rail docks and runs along it.";
+"Left" = "Left";
+"Top" = "Top";
+"Percentages across" = "Percentages across";
+"Turn red at" = "Turn red at";
+"Where a ring turns from amber to red. A spent limit is always red." = "Where a ring turns from amber to red. A spent limit is always red.";
+"Alert colour when docked" = "Alert colour when docked";
+"When off, the collapsed rail shows no alert colour." = "When off, the collapsed rail shows no alert colour.";
+"Ring activity animation" = "Ring activity animation";
+"The turning mark for a working CLI or a reading being fetched. Off leaves the ring still." = "The turning mark for a working CLI or a reading being fetched. Off leaves the ring still.";
+"Percentages at the side" = "Percentages at the side";
+"The figure under each ring, docked left or right." = "The figure under each ring, docked left or right.";
+"Time until reset" = "Time until reset";
+"A second arc outside each ring, showing progress through the current window." = "A second arc outside each ring, showing progress through the current window.";
+"Time ring direction" = "Time ring direction";
+"The outer arc fills with time elapsed or empties with time left." = "The outer arc fills with time elapsed or empties with time left.";
+"Elapsed" = "Elapsed";
+"Remaining" = "Remaining";
+"Capsule" = "Capsule";
+"Gem" = "Gem";
+"Arch" = "Arch";
+"Cloud" = "Cloud";
+"Figure above the ring" = "Figure above the ring";
+"Show what's left" = "Show what's left";
+"Forecast" = "Forecast";
+"Whether each limit runs out early, on the card." = "Whether each limit runs out early, on the card.";
+"Counts down instead of up, figure and ring together." = "Counts down instead of up, figure and ring together.";
+"Swaps the two, wherever the panel is." = "Swaps the two, wherever the panel is.";
+"When the panel lies across: docked to the top or bottom, or free." = "When the panel lies across: docked to the top or bottom, or free.";
+"Bottom" = "Bottom";
+"Figures beside the rings" = "Figures beside the rings";
+"Only when the panel lies free across. A thinner, longer panel." = "Only when the panel lies free across. A thinner, longer panel.";
+"Drag it anywhere; near an edge it snaps on." = "Drag it anywhere; near an edge it snaps on.";
+"Right" = "Right";
+
+"Show in panel" = "Show in panel";
+"Current usage" = "Current usage";
+"Account" = "Account";
+
+"Version" = "Version";
+"Usage data" = "Usage data";
+"Source code" = "Source code";
+"Credits" = "Credits";
+"Line icons and hover animations by Kubai, available under the MIT License." = "Line icons and hover animations by Kubai, available under the MIT License.";
+"Provider marks from github.com/lobehub/lobe-icons." = "Provider marks from github.com/lobehub/lobe-icons.";
+
+"Language" = "Language";
+"Interface language" = "Interface language";
+"Takes effect right away." = "Takes effect right away.";
+"System" = "System";
+
+/* Floating panel */
+"%@ Usage" = "%@ Usage";
+
+
+
+/* Accessibility */
+"Pulse floating usage panel" = "Pulse floating usage panel";
+"Provider usage selector" = "Provider usage selector";
+"%@ usage" = "%@ usage";
+"%@ usage details" = "%@ usage details";
+"%@ used, %@" = "%@ used, %@";
+"%@ left, %@" = "%@ left, %@";
+"%@ used. %@" = "%@ used. %@";
+"%@ left. %@" = "%@ left. %@";
+
+/* Usage data */
+"5-hour limit" = "5-hour limit";
+"Weekly limit" = "Weekly limit";
+"Spend limit" = "Spend limit";
+"%@-day limit" = "%@-day limit";
+"%@-hour limit" = "%@-hour limit";
+"%@ days" = "%@ days";
+"%@ hours" = "%@ hours";
+"Sign in to Codex to see usage." = "Sign in to Codex to see usage.";
+"No limits reported." = "No limits reported.";
+"Connect Claude Code in Settings to see usage." = "Connect Claude Code in Settings to see usage.";
+"Waiting for the next Claude Code response." = "Waiting for the next Claude Code response.";
+"Loading…" = "Loading…";
+"No reading" = "No reading";
+"Share of this week's usage" = "Share of this week's usage";
+"As Anthropic reports it. Together the shares make up the whole week." = "As Anthropic reports it. Together the shares make up the whole week.";
+"Refreshing…" = "Refreshing…";
+"Refresh usage" = "Refresh usage";
+"Activate to refresh usage." = "Activate to refresh usage.";
+"Connection" = "Connection";
+"Claude Code status line" = "Claude Code status line";
+"Connect" = "Connect";
+"Disconnect" = "Disconnect";
+"Plan" = "Plan";
+"Credit balance" = "Credit balance";
+"Resets %@" = "Resets %@";
+"As of %@" = "As of %@";
+"Reading may be out of date" = "Reading may be out of date";
+"%@ Used" = "%@ Used";
+"%@ Left" = "%@ Left";
+"Codex isn't installed." = "Codex isn't installed.";
+"Couldn't start the Codex helper." = "Couldn't start the Codex helper.";
+"Sign in to Claude Code to see usage." = "Sign in to Claude Code to see usage.";
+"A backup for when the saved login expires. Your own status line keeps working." = "A backup for when the saved login expires. Your own status line keeps working.";
+"Ring shows" = "Ring shows";
+"Ring measures" = "Ring measures";
+"Ring colour" = "Ring colour";
+"Custom" = "Custom";
+"Colour" = "Colour";
+"Coloured by how much is left." = "Coloured by how much is left.";
+"A colour of your own, whatever the usage." = "A colour of your own, whatever the usage.";
+"Which limit the rail's ring tracks." = "Which limit the rail's ring tracks.";
+"Highest usage" = "Highest usage";
+"Automatic" = "Automatic";
+"Default browser" = "Default browser";
+"Default browser (%@)" = "Default browser (%@)";
+"Pulse can't read your default browser. Choose a browser from the list." = "Pulse can't read your default browser. Choose a browser from the list.";
+"Usage endpoint" = "Usage endpoint";
+"Provider tooling" = "Provider tooling";
+"Use the endpoint when possible, the other route when not." = "Use the endpoint when possible, the other route when not.";
+"Reads your account's limits with the login Claude Code saved." = "Reads your account's limits with the login Claude Code saved.";
+"Reads your account's limits with the login Codex saved." = "Reads your account's limits with the login Codex saved.";
+"Reads your account's limits with the login Grok saved." = "Reads your account's limits with the login Grok saved.";
+"Uses whatever Claude Code last reported to its status line." = "Uses whatever Claude Code last reported to its status line.";
+"Asks the Codex app server, which signs in on its own." = "Asks the Codex app server, which signs in on its own.";
+"Read usage from" = "Read usage from";
+"Check every" = "Check every";
+"How often to fetch new figures." = "How often to fetch new figures.";
+"%@ seconds" = "%@ seconds";
+"%@ minutes" = "%@ minutes";
+"The service didn't respond." = "The service didn't respond.";
+"Couldn't read the reply." = "Couldn't read the reply.";
+"Checking too often — easing off." = "Checking too often — easing off.";
+"The service returned an error." = "The service returned an error.";
+"1 minute" = "1 minute";
+
+/* Usage history */
+"Usage history" = "Usage history";
+"Today" = "Today";
+"All time" = "All time";
+"This month" = "This month";
+"Last month" = "Last month";
+"This year" = "This year";
+"Custom range" = "Custom range";
+"Dates" = "Dates";
+"First day" = "First day";
+"Last day" = "Last day";
+"Limit reset credits" = "Limit reset credits";
+"Next expiry" = "Next expiry";
+"1 available" = "1 available";
+"%@ available" = "%@ available";
+"%@ tokens" = "%@ tokens";
+"Tokens per day" = "Tokens per day";
+"No published price for %@, so those tokens are counted but not costed." = "No published price for %@, so those tokens are counted but not costed.";
+"Reading logs" = "Reading logs";
+"No history yet" = "No history yet";
+"Nothing has been logged on this Mac yet, so there is no history to add up." = "Nothing has been logged on this Mac yet, so there is no history to add up.";
+"Token spend reading is off" = "“Read local usage records” is off";
+"From this Mac's usage records." = "From this Mac's usage records.";
+"Account total" = "Account total";
+
+/* Budget estimate */
+"Busiest day" = "Busiest day";
+"Next expires in %@" = "Next expires in %@";
+"Top model" = "Top model";
+"Estimated value" = "Estimated value";
+"%@ used so far" = "%@ used so far";
+"An estimate: this Mac's spend this window, divided by the used percentage the provider reports. It reads low when the account is also used elsewhere; if the percentage rises while this Mac spends nothing, the window is no longer estimated. Windows with too little use are left out." = "An estimate: this Mac's spend this window, divided by the used percentage the provider reports. It reads low when the account is also used elsewhere; if the percentage rises while this Mac spends nothing, the window is no longer estimated. Windows with too little use are left out.";
+"Also used somewhere this Mac's logs can't see" = "Also used somewhere this Mac's logs can't see";
+"Not estimated" = "Not estimated";
+
+/* Adaptive refresh */
+"2 to 30 minutes as needed. Now: %@ minutes." = "2 to 30 minutes as needed. Now: %@ minutes.";
+
+/* Auto-collapse */
+"Hide until pointed at" = "Hide until pointed at";
+"Against a screen edge, the rail shrinks to a sliver until you point at it." = "Against a screen edge, the rail shrinks to a sliver until you point at it.";
+"Show usage panel" = "Show usage panel";
+
+/* Free placement */
+"Position" = "Position";
+"Free across" = "Free across";
+"Free upright" = "Free upright";
+"Last 31 days" = "Last 31 days";
+
+/* Panel size */
+"Size" = "Size";
+"Spacing" = "Spacing";
+"Round ends" = "Round ends";
+"Progress bars" = "Progress bars";
+"How limit bars are drawn on the card and in the menu." = "How limit bars are drawn on the card and in the menu.";
+"Continuous" = "Continuous";
+"Segmented" = "Segmented";
+"The rail's ends follow the ring's own curve." = "The rail's ends follow the ring's own curve.";
+"How much air there is between the rings." = "How much air there is between the rings.";
+"Tight" = "Tight";
+"Loose" = "Loose";
+"Size of the rail on screen." = "Size of the rail on screen.";
+"Small" = "Small";
+"Standard" = "Standard";
+"Large" = "Large";
+
+/* Launch at login */
+"Open at login" = "Open at login";
+"Start Pulse automatically when you log in." = "Start Kota automatically when you log in.";
+"Waiting for approval in System Settings › General › Login Items." = "Waiting for approval in System Settings › General › Login Items.";
+
+"Show Dock icon while Settings or a recap is open" = "Show Dock icon while Settings or a recap is open";
+"So these windows can be found again with the Dock or ⌘-Tab; the icon goes when they close." = "So these windows can be found again with the Dock or ⌘-Tab; the icon goes when they close.";
+
+/* Menu bar icon */
+"Hide menu bar icon" = "Hide menu bar icon";
+"Remove Pulse from the menu bar; use the panel menu or shortcut to open settings." = "Remove Pulse from the menu bar; use the panel menu or shortcut to open settings.";
+
+/* Liquid Glass */
+"Liquid Glass" = "Liquid Glass";
+"Clear glass that shows what is behind the panel, instead of a solid surface." = "Clear glass that shows what is behind the panel, instead of a solid surface.";
+"Panel colour" = "Panel colour";
+"Light suits a bright screen. Not available with Liquid Glass." = "Light suits a bright screen. Not available with Liquid Glass.";
+"Black" = "Black";
+"Light" = "Light";
+"Transparency" = "Transparency";
+"Clearer to the right; the text turns black, which is hard to read over dark windows." = "Clearer to the right; the text turns black, which is hard to read over dark windows.";
+"Open Antigravity to see its usage." = "Open Antigravity to see its usage.";
+"Asks the language server Antigravity runs while it is open." = "Asks the language server Antigravity runs while it is open.";
+"Reads Antigravity while it is open, else the agy CLI." = "Reads Antigravity while it is open, else the agy CLI.";
+"CLI" = "CLI";
+"Asks the agy CLI, using the login it already saved." = "Asks the agy CLI, using the login it already saved.";
+"The agy CLI isn't installed. Install it, or choose another source in Settings." = "The agy CLI isn't installed. Install it, or choose another source in Settings.";
+"This version of the agy CLI can't report usage. Update it to 1.1.11 or later." = "This version of the agy CLI can't report usage. Update it to 1.1.11 or later.";
+
+/* Cursor */
+"Sign in to Grok Build to see usage." = "Sign in to Grok Build to see usage.";
+"Grok Build's saved login was refused. Open Grok Build to renew it." = "Grok Build's saved login was refused. Open Grok Build to renew it.";
+"Sign in to Grok to see usage." = "Sign in to Grok to see usage.";
+"Grok's login expired. Use Grok to renew it." = "Grok's login expired. Use Grok to renew it.";
+"This Grok Build plan doesn't include Grok Bot." = "This Grok Build plan doesn't include Grok Bot.";
+"Reads your account's limits with the login Grok Build saved." = "Reads your account's limits with the login Grok Build saved.";
+"Grok Build's own login" = "Grok Build's own login";
+"Grok's own login" = "Grok's own login";
+"Uses the login Grok's CLI already saved." = "Uses the login Grok's CLI already saved.";
+"Devin's own app" = "Devin's own app";
+"Reads what Devin saved the last time it started." = "Reads what Devin saved the last time it started.";
+"Asks Devin for your quota, with the token you entered." = "Asks Devin for your quota, with the token you entered.";
+"A Bearer token from app.devin.ai, a space, then your organization. Optional: without it, Pulse reads Devin's app. Stored encrypted on this Mac." = "A Bearer token from app.devin.ai, a space, then your organization. Optional: without it, Pulse reads Devin's app. Stored encrypted on this Mac.";
+"Uses the login Grok Build already saved." = "Uses the login Grok Build already saved.";
+"Refresh" = "Refresh";
+"Pulse %@ is available" = "Pulse %@ is available";
+"Check now" = "Check now";
+"Checking…" = "Checking…";
+"Built from source — no update check." = "Built from source — no update check.";
+"%@ installed · %@ available" = "%@ installed · %@ available";
+"%@ · up to date" = "%@ · up to date";
+"Update to %@" = "Update to %@";
+"Check automatically" = "Check automatically";
+"Checks every two hours." = "Checks every two hours.";
+"Couldn't reach the update feed." = "Couldn't reach the update feed.";
+"Uses the key you entered." = "Uses the key you entered.";
+"API key" = "API key";
+"Session cookie" = "Session cookie";
+"Read from browser" = "Read from browser";
+"Only %@." = "Only %@.";
+"Only %@. It will ask for the keychain." = "Only %@. It will ask for the keychain.";
+"Starts with %@." = "Starts with %@.";
+"Starts with %@. It will ask for the keychain." = "Starts with %@. It will ask for the keychain.";
+"Finds it in the browser you signed in with." = "Finds it in the browser you signed in with.";
+"Read" = "Read";
+"No browser cookie store was found." = "No browser cookie store was found.";
+"macOS didn't allow Pulse to read %@'s cookies. In System Settings › Privacy & Security › Full Disk Access, turn on Pulse (if it is already on, remove it and add it again), then quit and reopen Pulse." = "macOS didn't allow Pulse to read %@'s cookies. In System Settings › Privacy & Security › Full Disk Access, turn on Pulse (if it is already on, remove it and add it again), then quit and reopen Pulse.";
+"No Chromium browser was found." = "No Chromium browser was found.";
+"No Devin session found. Sign in at app.devin.ai first." = "No Devin session found. Sign in at app.devin.ai first.";
+"Token and organization" = "Token and organization";
+"Read from %@." = "Read from %@.";
+"No Ollama session found. Sign in at ollama.com first." = "No Ollama session found. Sign in at ollama.com first.";
+"Copied from your browser. Stored encrypted on this Mac." = "Copied from your browser. Stored encrypted on this Mac.";
+"Add an Ollama session in Settings." = "Add an Ollama session in Settings.";
+"The Ollama session expired. Sign in again and add it." = "The Ollama session expired. Sign in again and add it.";
+"Ollama's page has changed and can no longer be read." = "Ollama's page has changed and can no longer be read.";
+"Reads your quota from Ollama's own settings page." = "Reads your quota from Ollama's own settings page.";
+"Show" = "Show";
+"Hide" = "Hide";
+"Save" = "Save";
+"Monthly limit" = "Monthly limit";
+"Daily limit" = "Daily limit";
+"Message allowance" = "Message allowance";
+"estimated" = "estimated";
+"Last read" = "Last read";
+"Not yet" = "Not yet";
+"That key was refused. Check it in Settings." = "That key was refused. Check it in Settings.";
+"Claude Code's saved login expired. Use Claude Code, or connect the status line." = "Claude Code's saved login expired. Use Claude Code, or connect the status line.";
+"Keep reading Claude Code's usage after its login expires?" = "Keep reading Claude Code's usage after its login expires?";
+"Claude Code's saved login lasts a few hours, and only Claude Code can renew it. Claude Code also sends your limits to the registered status line command; with Pulse as that command, usage stays current after the login expires.\n\nThis edits ~/.claude/settings.json and the status line at the bottom of your Claude Code sessions. Your existing status line keeps working, and you can disconnect in Settings." = "Claude Code's saved login lasts a few hours, and only Claude Code can renew it. Claude Code also sends your limits to the registered status line command; with Pulse as that command, usage stays current after the login expires.\n\nThis edits ~/.claude/settings.json and the status line at the bottom of your Claude Code sessions. Your existing status line keeps working, and you can disconnect in Settings.";
+"Not now" = "Not now";
+"Order" = "Order";
+"Add an API key in Settings." = "Add an API key in Settings.";
+"Devin isn't installed." = "Devin isn't installed.";
+"Open Devin and sign in, so it can record your plan." = "Open Devin and sign in, so it can record your plan.";
+"Add your Devin organization after the token, separated by a space." = "Add your Devin organization after the token, separated by a space.";
+"Stored encrypted on this Mac." = "Stored encrypted on this Mac.";
+"From z.ai. Stored encrypted on this Mac." = "From z.ai. Stored encrypted on this Mac.";
+"%@ points" = "%@ points";
+"From bigmodel.cn. Stored encrypted on this Mac." = "From bigmodel.cn. Stored encrypted on this Mac.";
+"From platform.minimax.io. Stored encrypted on this Mac." = "From platform.minimax.io. Stored encrypted on this Mac.";
+"From platform.minimaxi.com. Stored encrypted on this Mac." = "From platform.minimaxi.com. Stored encrypted on this Mac.";
+"From commandcode.ai. Optional — Pulse can use the login Command Code saved. Stored encrypted on this Mac." = "From commandcode.ai. Optional — Pulse can use the login Command Code saved. Stored encrypted on this Mac.";
+"Couldn't connect the status line" = "Couldn't connect the status line";
+"~/.claude/settings.json couldn't be read, and Pulse won't overwrite a file it doesn't understand. Check it, then connect from Settings." = "~/.claude/settings.json couldn't be read, and Pulse won't overwrite a file it doesn't understand. Check it, then connect from Settings.";
+"Move %@ up" = "Move %@ up";
+"Move %@ down" = "Move %@ down";
+"Not shown" = "Not shown";
+
+/* Accounts */
+"Accounts" = "Accounts";
+"Add another account" = "Add another account";
+"Opens the provider's own sign-in page." = "Opens the provider's own sign-in page.";
+"Sign in…" = "Sign in…";
+"Sign out" = "Sign out";
+"GitHub account" = "GitHub account";
+"Authorize on GitHub's page. Pulse asks only to read your profile." = "Authorize on GitHub's page. Pulse asks only to read your profile.";
+"Signed in. Pulse holds a read-only token for this Mac." = "Signed in. Pulse holds a read-only token for this Mac.";
+"Grok Build account" = "Grok Build account";
+"Optional. Without it, Pulse reads the Grok Build app's login." = "Optional. Without it, Pulse reads the Grok Build app's login.";
+"JetBrains account" = "JetBrains account";
+"Optional. Without it, Pulse reads only the quota the IDE saved." = "Optional. Without it, Pulse reads only the quota the IDE saved.";
+"The saved login has expired or was refused. Sign in again." = "The saved login has expired or was refused. Sign in again.";
+"Signed in. Pulse holds the token for this Mac." = "Signed in. Pulse holds the token for this Mac.";
+"The browser didn't come back." = "The browser didn't come back.";
+"Cancel" = "Cancel";
+"Code" = "Code";
+"Copied — paste it on the page that opened." = "Copied — paste it on the page that opened.";
+"Copied. Sign in there first if asked, then paste it." = "Copied. Sign in there first if asked, then paste it.";
+"Already on the page. Sign in there first if asked, then approve it." = "Already on the page. Sign in there first if asked, then approve it.";
+"Copy" = "Copy";
+"Open page" = "Open page";
+"Sign-in" = "Sign-in";
+"Name" = "Name";
+"Remove account" = "Remove account";
+"Forgets its login and takes it off the rail." = "Forgets its login and takes it off the rail.";
+"Another gateway with its own address, key and name." = "Another gateway with its own address, key and name.";
+"Add" = "Add";
+"Forgets its address and key and takes it off the rail." = "Forgets its address and key and takes it off the rail.";
+"Remove" = "Remove";
+"Couldn't save the login on this Mac." = "Couldn't save the login on this Mac.";
+"Sign in to this account again in Settings." = "Sign in to this account again in Settings.";
+"Sign in from Settings to see usage." = "Sign in from Settings to see usage.";
+"This provider can't be signed in to from Pulse." = "This provider can't be signed in to from Pulse.";
+"Finish or close the sign-in already running, then try again." = "Finish or close the sign-in already running, then try again.";
+"Sign-in was cancelled." = "Sign-in was cancelled.";
+"The browser didn't come back. If it showed an error, try again." = "The browser didn't come back. If it showed an error, try again.";
+"This page can be closed." = "This page can be closed.";
+"Sign-in failed. You can close this page." = "Sign-in failed. You can close this page.";
+"Signed in. You can close this page and go back to Pulse." = "Signed in. You can close this page and go back to Pulse.";
+"Read from each provider's own account. Pulse shows the figures they report; where it has to infer one, the figure itself says so." = "Read from each provider's own account. Pulse shows the figures they report; where it has to infer one, the figure itself says so.";
+"Panel design inspired by Vinz's work shared on X." = "Panel design inspired by Vinz's work shared on X.";
+"Open" = "Open";
+"under 15 minutes" = "under 15 minutes";
+"about an hour" = "about an hour";
+"about %@ minutes" = "about %@ minutes";
+"about %@ hours" = "about %@ hours";
+"Runs out in %@" = "Runs out in %@";
+"Expected to last the window" = "Expected to last the window";
+"Won't last the window" = "Won't last the window";
+
+/* The Claude desktop app as a usage route */
+"Desktop app" = "Desktop app";
+"Uses the session the Claude desktop app is signed in with." = "Uses the session the Claude desktop app is signed in with.";
+"Sign in to the Claude desktop app to see usage." = "Sign in to the Claude desktop app to see usage.";
+"Pulse needs keychain access for the Claude desktop app's session. Refresh to ask again." = "Pulse needs keychain access for the Claude desktop app's session. Refresh to ask again.";
+"Pulse needs keychain access for Grok Build's saved login. Refresh to ask again." = "Pulse needs keychain access for Grok Build's saved login. Refresh to ask again.";
+"The Claude desktop app's session was refused. Open it and sign in again." = "The Claude desktop app's session was refused. Open it and sign in again.";
+
+/* Notifications */
+"Notifications" = "Notifications";
+"Off" = "Off";
+"Warn at" = "Warn at";
+"Notify when a limit passes this, and again when it is spent." = "Notify when a limit passes this, and again when it is spent.";
+"Turned off for Pulse in System Settings › Notifications." = "Turned off for Pulse in System Settings › Notifications.";
+"Notifications need the bundled app." = "Notifications need the bundled app.";
+"When a limit comes back" = "When a limit comes back";
+"Only for one you were warned about." = "Only for one you were warned about.";
+"When a reading stops arriving" = "When a reading stops arriving";
+"After several failed checks in a row, once per outage." = "After several failed checks in a row, once per outage.";
+"Can't be read" = "Can't be read";
+"The last few checks didn't get through, so the panel is showing older figures." = "The last few checks didn't get through, so the panel is showing older figures.";
+"%@ used." = "%@ used.";
+"%@ left." = "%@ left.";
+"This limit is spent." = "This limit is spent.";
+"This limit has reset." = "This limit has reset.";
+"Before a weekly limit resets" = "Before a weekly limit resets";
+"1 day and 1 hour before, if some of it is left. Codex only for now." = "1 day and 1 hour before, if some of it is left. Codex only for now.";
+"Before a limit reset credit expires" = "Before a limit reset credit expires";
+"Codex: 1 day and 1 hour before each one expires. While this is on, Pulse reads them on every Codex refresh." = "Codex: 1 day and 1 hour before each one expires. While this is on, Pulse reads them on every Codex refresh.";
+"%@ left. Resets in %@, at %@." = "%@ left. Resets in %@, at %@.";
+"One expires in %@, at %@." = "One expires in %@, at %@.";
+"%@ are about to expire, the first in %@, at %@." = "%@ are about to expire, the first in %@, at %@.";
+
+/* Settings sidebar search */
+"Search" = "Search";
+"Back" = "Back";
+"Forward" = "Forward";
+"No matches" = "No matches";
+
+/* Resetting the rail order */
+"Reset order" = "Reset order";
+"Back to the order Pulse ships with." = "Back to the order Pulse ships with.";
+"Reset" = "Reset";
+
+/* Volcengine / Volcengine Ark */
+"Install arkcli and run `arkcli auth login`, or add access keys in Settings." = "Install arkcli and run `arkcli auth login`, or add access keys in Settings.";
+"arkcli isn't signed in. Run `arkcli auth login`." = "arkcli isn't signed in. Run `arkcli auth login`.";
+"Signs Volcengine's usage API with the access keys you entered." = "Signs Volcengine's usage API with the access keys you entered.";
+"Asks arkcli, using the login it already saved." = "Asks arkcli, using the login it already saved.";
+"Access keys" = "Access keys";
+"AccessKeyID:SecretAccessKey, from Volcengine. Optional — arkcli needs none. Stored encrypted on this Mac." = "AccessKeyID:SecretAccessKey, from Volcengine. Optional — arkcli needs none. Stored encrypted on this Mac.";
+"Antigravity is open but didn't answer. Restarting it usually helps." = "Antigravity is open but didn't answer. Restarting it usually helps.";
+
+/* The second usage ring */
+"Second limit inside the ring" = "Second limit inside the ring";
+"An inner ring for the next-fullest limit." = "An inner ring for the next-fullest limit.";
+"That key works. The account has no Coding Plan running on it." = "That key works. The account has no Coding Plan running on it.";
+
+/* Usage history read from a provider's own statistics */
+"Reported by %@ for the whole account, so it covers every machine you use it on. It counts tokens only — the figures behind it cannot be turned into a cost." = "Reported by %@ for the whole account, so it covers every machine you use it on. It counts tokens only — the figures behind it cannot be turned into a cost.";
+"This account hasn't used anything yet, so there is nothing to chart." = "This account hasn't used anything yet, so there is nothing to chart.";
+"Asking %@" = "Asking %@";
+"Last 7 days" = "Last 7 days";
+
+/* Splitting one account's rail ring into one per model group */
+"A ring for each model group" = "A ring for each model group";
+"One ring per model group." = "One ring per model group.";
+"Ring for %@" = "Ring for %@";
+"Shown on the panel." = "Shown on the panel.";
+"Not shown on the panel." = "Not shown on the panel.";
+"%@ didn't answer, so there is nothing to chart yet. Try again in a moment." = "%@ didn't answer, so there is nothing to chart yet. Try again in a moment.";
+"Add a key above and Pulse can read this account's history." = "Add a key above and Pulse can read this account's history.";
+"This account is switched off, so Pulse hasn't asked for its history." = "This account is switched off, so Pulse hasn't asked for its history.";
+"Since top-up" = "Since top-up";
+"Balance only" = "Balance only";
+"My budget" = "My budget";
+"since top-up" = "since top-up";
+"of your budget" = "of your budget";
+"Full tank" = "Full tank";
+"The balance the ring counts as full." = "The balance the ring counts as full.";
+"How much of the balance Pulse last saw you top up to is gone." = "How much of the balance Pulse last saw you top up to is gone.";
+"How much of the figure you set is gone." = "How much of the figure you set is gone.";
+"From platform.deepseek.com. Stored encrypted on this Mac." = "From platform.deepseek.com. Stored encrypted on this Mac.";
+"Balance" = "Balance";
+"Warn below" = "Warn below";
+"Notify once when the balance falls under this. Blank for never." = "Notify once when the balance falls under this. Blank for never.";
+
+// Token spend: every agent's history added up.
+"Token spend" = "Token spend";
+"Read local usage records" = "Read local usage records";
+"When enabled, scans local records and exports." = "When enabled, scans local records and exports.";
+"Reading %@…" = "Reading %@…";
+"Span" = "Span";
+"Counting" = "Counting";
+"Rescan" = "Rescan";
+"Total" = "Total";
+"Reading…" = "Reading…";
+"Nothing yet" = "Nothing yet";
+"Going through local records and exports." = "Going through local records and exports.";
+"No local records or exports have been found yet." = "No local records or exports have been found yet.";
+"Active days" = "Active days";
+"%@ of %@" = "%@ of %@";
+"Busiest" = "Busiest";
+"Agents" = "Agents";
+"By agent" = "By agent";
+"By model" = "By model";
+"API estimate" = "API estimate";
+"Partial estimate" = "Partial estimate";
+"Estimate unavailable" = "Estimate unavailable";
+"%@ tokens unpriced" = "%@ tokens unpriced";
+"Excludes unpriced tokens." = "Excludes unpriced tokens.";
+"< %@" = "< %@";
+"Last %@ days" = "Last %@ days";
+"All agents" = "All agents";
+"Nothing in this span" = "Nothing in this span";
+"Try a longer span, or rescan." = "Try a longer span, or rescan.";
+"This agent" = "This agent";
+"Current streak" = "Current streak";
+"Longest streak" = "Longest streak";
+"Peak hour" = "Peak hour";
+"Most tokens" = "Most tokens";
+"By kind" = "By kind";
+"Output" = "Output";
+"Input" = "Input";
+"Recorded input, with reported cache hits counted separately." = "Recorded input, with reported cache hits counted separately.";
+"Recorded input, with reported cache hits counted separately. Includes %@ recorded cache writes." = "Recorded input, with reported cache hits counted separately. Includes %@ recorded cache writes.";
+"Recorded cache hits. Unreported cache use is not estimated." = "Recorded cache hits. Unreported cache use is not estimated.";
+"These records carry no cache figures." = "These records carry no cache figures.";
+"Not reported" = "Not reported";
+"Cached" = "Cached";
+"Model output as recorded by each agent." = "Model output as recorded by each agent.";
+"By hour" = "By hour";
+"By month" = "By month";
+"Pattern" = "Pattern";
+"Active hours" = "Active hours";
+"Tokens per hour" = "Tokens per hour";
+"%@ o'clock" = "%@:00";
+"Busiest hour" = "Busiest hour";
+"Day by day" = "Day by day";
+"Date" = "Date";
+"Cost" = "Cost";
+"%@ per page" = "%@ per page";
+"%@–%@ of %@" = "%@–%@ of %@";
+"By project" = "By project";
+"%@ sessions · last used %@" = "%@ sessions · last used %@";
+"By session" = "By session";
+"%@ models without public pricing: tokens only." = "%@ models without public pricing: tokens only.";
+"All models" = "All models";
+"Show all models" = "Show all models";
+"Show fewer" = "Show fewer";
+"Show this model's details" = "Show this model's details";
+"Token breakdown unavailable." = "Token breakdown unavailable.";
+"Hourly detail unavailable." = "Hourly detail unavailable.";
+"Some records use session report dates." = "Some records use session report dates.";
+"Counts may be incomplete." = "Counts may be incomplete.";
+"Some compressed records could not be read." = "Some compressed records could not be read.";
+"No usage data read" = "No usage data read";
+"Previous page" = "Previous page";
+"Next page" = "Next page";
+"Rows per page" = "Rows per page";
+"Shortcuts" = "Shortcuts";
+"Open settings" = "Open settings";
+"Reaches this window with the menu bar icon out of sight." = "Reaches this window with the menu bar icon out of sight.";
+"Show or hide the panel" = "Show or hide the panel";
+"Draws the usage rail, or takes it away." = "Draws the usage rail, or takes it away.";
+"Another app is already using this combination." = "Another app is already using this combination.";
+"Record a shortcut" = "Record a shortcut";
+"Clear this shortcut" = "Clear this shortcut";
+"Not set" = "Not set";
+"Press keys…" = "Press keys…";
+"Add ⌘, ⌥ or ⌃" = "Add ⌘, ⌥ or ⌃";
+
+/* Xiaomi Coding Plan */
+"No Xiaomi session found. Sign in at platform.xiaomimimo.com first." = "No Xiaomi session found. Sign in at platform.xiaomimimo.com first.";
+"Sign in to Xiaomi's platform in a browser to see usage." = "Sign in to Xiaomi's platform in a browser to see usage.";
+"Xiaomi's saved session expired. Sign in again in your browser." = "Xiaomi's saved session expired. Sign in again in your browser.";
+"No Coding Plan on this Xiaomi account." = "No Coding Plan on this Xiaomi account.";
+"Reads the console with your signed-in browser session." = "Reads the console with your signed-in browser session.";
+
+/* Network proxy */
+"Network" = "Network";
+"Proxy" = "Proxy";
+"No Proxy" = "No Proxy";
+"Follow System" = "Follow System";
+"System Proxy Only" = "System Proxy Only";
+"Custom Proxy" = "Custom Proxy";
+"Pulse connects directly and ignores the proxy in macOS settings." = "Pulse connects directly and ignores the proxy in macOS settings.";
+"Uses the proxy in macOS settings, or connects directly when there is none." = "Uses the proxy in macOS settings, or connects directly when there is none.";
+"Uses the proxy in macOS settings, and doesn't connect when there is none." = "Uses the proxy in macOS settings, and doesn't connect when there is none.";
+"A proxy for Pulse only." = "A proxy for Pulse only.";
+"macOS has no proxy switched on, so Pulse isn't connecting." = "macOS has no proxy switched on, so Pulse isn't connecting.";
+"No proxy is switched on in macOS, so Pulse didn't connect." = "No proxy is switched on in macOS, so Pulse didn't connect.";
+"Type" = "Type";
+"HTTP" = "HTTP";
+"SOCKS5" = "SOCKS5";
+"Host" = "Host";
+"The proxy server's name or address." = "The proxy server's name or address.";
+"Enter a host." = "Enter a host.";
+"Port" = "Port";
+"A number from 1 to 65535." = "A number from 1 to 65535.";
+"Enter a whole number from 1 to 65535." = "Enter a whole number from 1 to 65535.";
+
+/* Provider selection */
+"Choose services to monitor" = "Choose services to monitor";
+"Choose services to start monitoring…" = "Choose services to start monitoring…";
+"New services detected" = "New services detected";
+"Choose at least one service. Pulse reads logins and usage only after you finish; you can change this later in Settings." = "Choose at least one service. Kota reads logins and usage only after you finish; you can change this later in Settings.";
+"This version supports more services found on your Mac. Choose any to add; your current choices stay." = "This version supports more services found on your Mac. Choose any to add; your current choices stay.";
+"Detected on this Mac" = "Detected on this Mac";
+"Select detected services" = "Select detected services";
+"Done" = "Done";
+"Enable a service in its settings to start monitoring." = "Enable a service in its settings to start monitoring.";
+"Reads Claude Code's saved login from Keychain or its credentials file. May ask for Keychain access, including Claude Desktop's cookie storage." = "Reads Claude Code's saved login from Keychain or its credentials file. May ask for Keychain access, including Claude Desktop's cookie storage.";
+"Reads ~/.codex/auth.json and may run codex app-server with its saved login. Pulse does not request Keychain access." = "Reads ~/.codex/auth.json and may run codex app-server with its saved login. Pulse does not request Keychain access.";
+"Reads the running editor's local language server and connection token, or runs the agy CLI with its saved login. Pulse does not request Keychain access." = "Reads the running editor's local language server and connection token, or runs the agy CLI with its saved login. Pulse does not request Keychain access.";
+"Reads the login saved in Grok Build's local database. No Keychain prompt." = "Reads the login saved in Grok Build's local database. No Keychain prompt.";
+"Uses the Grok Build account you sign in to in Settings, or the login the Grok Build app saved." = "Uses the Grok Build account you sign in to in Settings, or the login the Grok Build app saved.";
+"Reads the login saved in ~/.grok/auth.json. No Keychain prompt." = "Reads the login saved in ~/.grok/auth.json. No Keychain prompt.";
+"Uses a key entered in Settings, or reads OpenCode's auth.json. No Keychain prompt." = "Uses a key entered in Settings, or reads OpenCode's auth.json. No Keychain prompt.";
+"Uses a key entered in Settings, or reads the saved GLM key files. No Keychain prompt." = "Uses a key entered in Settings, or reads the saved GLM key files. No Keychain prompt.";
+"Uses a key entered in Settings, or reads ~/.commandcode/auth.json. No Keychain prompt." = "Uses a key entered in Settings, or reads ~/.commandcode/auth.json. No Keychain prompt.";
+"Reads Devin's web login from local Chromium browsers without a prompt; may also read the desktop app's saved plan." = "Reads Devin's web login from local Chromium browsers without a prompt; may also read the desktop app's saved plan.";
+"Runs arkcli with its saved login, or uses access keys entered in Settings. Pulse does not request Keychain access." = "Runs arkcli with its saved login, or uses access keys entered in Settings. Pulse does not request Keychain access.";
+"Kiro CLI ACP" = "Kiro CLI ACP";
+"Uses Kiro CLI's signed-in session without reading its credentials." = "Uses Kiro CLI's signed-in session without reading its credentials.";
+"Kiro CLI isn't installed." = "Kiro CLI isn't installed.";
+"Update Kiro CLI to read subscription usage." = "Update Kiro CLI to read subscription usage.";
+"Sign in to Kiro CLI to see usage." = "Sign in to Kiro CLI to see usage.";
+"Runs Kiro CLI's native ACP usage method with its saved login. Pulse does not read or store Kiro credentials." = "Runs Kiro CLI's native ACP usage method with its saved login. Pulse does not read or store Kiro credentials.";
+"Asks Kiro CLI over ACP, using the login it already saved." = "Asks Kiro CLI over ACP, using the login it already saved.";
+"Uses a browser session you import in Settings. Importing may ask for browser Keychain access." = "Uses a browser session you import in Settings. Importing may ask for browser Keychain access.";
+"Uses the GitHub login you connect in Settings. No Keychain prompt." = "Uses the GitHub login you connect in Settings. No Keychain prompt.";
+"Uses only the API key you enter in Settings. No Keychain prompt." = "Uses only the API key you enter in Settings. No Keychain prompt.";
+"Top-up pack" = "Top-up pack";
+"Server address" = "Server address";
+"Edit address" = "Edit address";
+"Add the server address in Settings." = "Add the server address in Settings.";
+"The address needs https://, unless the server is on your own network." = "The address needs https://, unless the server is on your own network.";
+"Sends the key you enter only to the server address you enter. No Keychain prompt." = "Sends the key you enter only to the server address you enter. No Keychain prompt.";
+"A group API key from your sub2api deployment. Sent only to the address above. Stored encrypted on this Mac." = "A group API key from your sub2api deployment. Sent only to the address above. Stored encrypted on this Mac.";
+"A Personal Access Token from v2ex.com. Stored encrypted on this Mac." = "A Personal Access Token from v2ex.com. Stored encrypted on this Mac.";
+"Your own deployment's address, such as https://gateway.example.com. Pulse asks it for usage and sends nothing else." = "Your own deployment's address, such as https://gateway.example.com. Pulse asks it for usage and sends nothing else.";
+"The same key your AI client uses for this gateway. Sent only to the address above. Stored encrypted on this Mac." = "The same key your AI client uses for this gateway. Sent only to the address above. Stored encrypted on this Mac.";
+"Credit allowance" = "Credit allowance";
+"Team credits" = "Team credits";
+"Plan credits" = "Plan credits";
+"Dedicated credits" = "Dedicated credits";
+"Reward credits" = "Reward credits";
+"Show each part of the credits" = "Show each part of the credits";
+"Show credit amounts" = "Show credit amounts";
+"Each row on the card also shows the credits, such as 5,843 / 6,000. The rail keeps its percentages." = "Each row on the card also shows the credits, such as 5,843 / 6,000. The rail keeps its percentages.";
+"Show quota amounts" = "Show quota amounts";
+"Each row on the card also shows the amount, such as 176 / 300. The rail keeps its percentages." = "Each row on the card also shows the amount, such as 176 / 300. The rail keeps its percentages.";
+"No session" = "No session";
+"Read the session from your browser above to see the account's usage history." = "Read the session from your browser above to see the account's usage history.";
+"The whole account, editor and CLI alike. Used is before discounts and free allowances; charged is what was deducted." = "The whole account, editor and CLI alike. Used is before discounts and free allowances; charged is what was deducted.";
+"Credits used per day" = "Credits used per day";
+"From Qoder's usage records, in credits." = "From Qoder's usage records, in credits.";
+"Charged %@" = "Charged %@";
+"%@ credits used, %@ charged" = "%@ credits used, %@ charged";
+"Plan credits, a top-up pack and dedicated credits are spent separately. The total can look ample while one of them is nearly gone." = "Plan credits, a top-up pack and dedicated credits are spent separately. The total can look ample while one of them is nearly gone.";
+"%@: %@ credits expire" = "%@: %@ credits expire";
+"All expire %@" = "All expire %@";
+"All expire from %@, in %@ lots" = "All expire from %1$@, in %2$@ lots";
+"From %@: %@ credits expire in turn" = "From %1$@: %2$@ credits expire in turn";
+"Sign in to Qoder in a browser to see usage." = "Sign in to Qoder in a browser to see usage.";
+"Qoder's saved session expired. Sign in again in your browser." = "Qoder's saved session expired. Sign in again in your browser.";
+"This Qoder account has no credits." = "This Qoder account has no credits.";
+"Reads your credits with your signed-in browser session." = "Reads your credits with your signed-in browser session.";
+"No Qoder session found. Sign in at %@ first." = "No Qoder session found. Sign in at %@ first.";
+"Site" = "Site";
+"Where you signed in. Changing it clears the session." = "Where you signed in. Changing it clears the session.";
+"Where your key is from. Each site has its own." = "Where your key is from. Each site has its own.";
+"Where you signed in. Each site keeps its own session." = "Where you signed in. Each site keeps its own session.";
+"Sign in to StepFun's platform in a browser to see usage." = "Sign in to StepFun's platform in a browser to see usage.";
+"StepFun's saved session expired. Sign in again in your browser." = "StepFun's saved session expired. Sign in again in your browser.";
+"No Step Plan on this StepFun account." = "No Step Plan on this StepFun account.";
+"Reads your Step Plan with your signed-in browser session." = "Reads your Step Plan with your signed-in browser session.";
+"No StepFun session found. Sign in at %@ first." = "No StepFun session found. Sign in at %@ first.";
+
+/* Extensions */
+"An extension is a program you add that reports one account's usage. Pulse draws its output as a ring, runs it only once you switch it on, and gives it no credentials." = "An extension is a program you add that reports one account's usage. Pulse draws its output as a ring, runs it only once you switch it on, and gives it no credentials.";
+"Another extension already uses the id %@." = "Another extension already uses the id %@.";
+"Couldn't be used" = "Couldn't be used";
+"Each extension is a folder of its own, holding pulse-extension.json and its program." = "Each extension is a folder of its own, holding pulse-extension.json and its program.";
+"Extension" = "Extension";
+"Extension program" = "Extension program";
+"Extensions" = "Extensions";
+"Extensions folder" = "Extensions folder";
+"Folder" = "Folder";
+"Found" = "Found";
+"From pulse-extension.json. Pulse saves this extension's settings under it." = "From pulse-extension.json. Pulse saves this extension's settings under it.";
+"How to write an extension" = "How to write an extension";
+"Id" = "ID";
+"Its id must be lowercase letters, digits, dots, dashes or underscores, 64 at most." = "Its id must be lowercase letters, digits, dots, dashes or underscores, 64 at most.";
+"Its name is empty." = "Its name is empty.";
+"Its program has to be inside its own folder." = "Its program has to be inside its own folder.";
+"Its program isn't there, or isn't executable." = "Its program isn't there, or isn't executable.";
+"Look again" = "Look again";
+"Manage extensions" = "Manage extensions";
+"Metrics" = "Metrics";
+"No pulse-extension.json in this folder." = "No pulse-extension.json in this folder.";
+"None yet" = "None yet";
+"Program" = "Program";
+"Pulse reads this folder when it starts. After adding or changing an extension, look again." = "Pulse reads this folder when it starts. After adding or changing an extension, look again.";
+"Runs a program from your extensions folder on the refresh schedule. Pulse passes it no credentials; what it reads and where it connects are up to the program." = "Runs a program from your extensions folder on the refresh schedule. Pulse passes it no credentials; what it reads and where it connects are up to the program.";
+"Show in Finder" = "Show in Finder";
+"Shown in the panel" = "Shown in the panel";
+"Stopped if it hasn't answered by then." = "Stopped if it hasn't answered by then.";
+"The extension didn't answer in time." = "The extension didn't answer in time.";
+"The extension says its login has expired." = "The extension says its login has expired.";
+"The extension stopped with an error." = "The extension stopped with an error.";
+"This extension's program can't be run. Check its folder." = "This extension's program can't be run. Check its folder.";
+"Time limit" = "Time limit";
+"Written for extension schema %@, which this version of Pulse doesn't read." = "Written for extension schema %@, which this version of Pulse doesn't read.";
+"pulse-extension.json isn't valid JSON, or is missing a field." = "pulse-extension.json isn't valid JSON, or is missing a field.";
+"%@. Lowest %@, highest %@." = "%@. Lowest %@, highest %@.";
+
+/* Profiled providers: shared wording */
+"No session found. Sign in at %@ first." = "No session found. Sign in at %@ first.";
+"Nothing saved on this Mac yet. Open the service's app once, then retry." = "Nothing saved on this Mac yet. Open the service's app once, then retry.";
+"The app didn't save a quota Pulse can read on this Mac." = "The app didn't save a quota Pulse can read on this Mac.";
+"Read a browser session in Settings." = "Read a browser session in Settings.";
+"Open the service's app, or read a browser session in Settings." = "Open the service's app, or read a browser session in Settings.";
+"Sign in with this service's own app or command-line tool first." = "Sign in with this service's own app or command-line tool first.";
+"The browser session expired. Sign in on the website, then read it again in Settings." = "The browser session expired. Sign in on the website, then read it again in Settings.";
+"The saved login has expired. Sign in again with the service's own app or tool." = "The saved login has expired. Sign in again with the service's own app or tool.";
+"This account has no plan with usage limits." = "This account has no plan with usage limits.";
+
+/* ClinePass */
+"From app.cline.bot. Stored encrypted on this Mac." = "From app.cline.bot. Stored encrypted on this Mac.";
+
+/* Amp */
+"From ampcode.com/settings. Stored encrypted on this Mac." = "From ampcode.com/settings. Stored encrypted on this Mac.";
+/* Gemini */
+"Reads the login saved in ~/.gemini/oauth_creds.json. No Keychain prompt." = "Reads the login saved in ~/.gemini/oauth_creds.json. No Keychain prompt.";
+"Gemini CLI's own login" = "Gemini CLI's own login";
+"Uses the login Gemini CLI already saved. Using Gemini CLI renews it." = "Uses the login Gemini CLI already saved. Using Gemini CLI renews it.";
+
+/* Kilo Code */
+"Uses a key entered in Settings, or reads ~/.local/share/kilo/auth.json. No Keychain prompt." = "Uses a key entered in Settings, or reads ~/.local/share/kilo/auth.json. No Keychain prompt.";
+"From app.kilo.ai. Optional — Pulse can use the login the Kilo CLI saved. Stored encrypted on this Mac." = "From app.kilo.ai. Optional — Pulse can use the login the Kilo CLI saved. Stored encrypted on this Mac.";
+
+/* Mistral */
+/* Factory */
+"From app.factory.ai. Stored encrypted on this Mac." = "From app.factory.ai. Stored encrypted on this Mac.";
+
+/* Windsurf */
+
+/* Profiled providers: browser storage */
+"Reads windsurf.com's sign-in from a Chromium browser when you press Read. No Keychain prompt." = "Reads windsurf.com's sign-in from a Chromium browser when you press Read. No Keychain prompt.";
+"Browser session" = "Browser session";
+/* OpenAI API */
+"From platform.openai.com. Stored encrypted on this Mac." = "From platform.openai.com. Stored encrypted on this Mac.";
+
+/* JetBrains AI */
+"Without a sign-in, only the IDE's file is read." = "Without a sign-in, only the IDE's file is read.";
+"Reads the AI quota your JetBrains IDE saves on this Mac. After you sign in to a JetBrains account, Pulse asks JetBrains for it when the IDE saved none." = "Reads the AI quota your JetBrains IDE saves on this Mac. After you sign in to a JetBrains account, Pulse asks JetBrains for it when the IDE saved none.";
+"The IDE's saved quota, or JetBrains once signed in" = "The IDE's saved quota, or JetBrains once signed in";
+
+/* Warp */
+"From Warp's settings, under API Keys. Stored encrypted on this Mac." = "From Warp's settings, under API Keys. Stored encrypted on this Mac.";
+
+/* IBM Bob */
+"From bob.ibm.com. Stored encrypted on this Mac." = "From bob.ibm.com. Stored encrypted on this Mac.";
+/* Synthetic */
+"From synthetic.new. Stored encrypted on this Mac." = "From synthetic.new. Stored encrypted on this Mac.";
+
+/* ElevenLabs */
+"From elevenlabs.io, with the user_read permission. Stored encrypted on this Mac." = "From elevenlabs.io, with the user_read permission. Stored encrypted on this Mac.";
+
+/* Chutes */
+"From chutes.ai. Stored encrypted on this Mac." = "From chutes.ai. Stored encrypted on this Mac.";
+
+/* GitKraken AI */
+"Uses only the access token you enter in Settings. No Keychain prompt." = "Uses only the access token you enter in Settings. No Keychain prompt.";
+"The Bearer token from gitkraken.dev's usage request, copied from the browser's developer tools. Stored encrypted on this Mac." = "The Bearer token from gitkraken.dev's usage request, copied from the browser's developer tools. Stored encrypted on this Mac.";
+
+/* xKiro */
+"From xkiro.com. Stored encrypted on this Mac." = "From xkiro.com. Stored encrypted on this Mac.";
+
+/* Hyper */
+"From hyper.charm.land. Stored encrypted on this Mac." = "From hyper.charm.land. Stored encrypted on this Mac.";
+
+/* Atlas Cloud */
+"From atlascloud.ai, with permission to read the balance. Stored encrypted on this Mac." = "From atlascloud.ai, with permission to read the balance. Stored encrypted on this Mac.";
+
+/* Poe */
+"From poe.com/api/keys. Stored encrypted on this Mac." = "From poe.com/api/keys. Stored encrypted on this Mac.";
+/* Aixy */
+"From aixy-gateway.com. Stored encrypted on this Mac." = "From aixy-gateway.com. Stored encrypted on this Mac.";
+
+/* Neuralwatt */
+"From portal.neuralwatt.com. Stored encrypted on this Mac." = "From portal.neuralwatt.com. Stored encrypted on this Mac.";
+
+/* ClawRouter */
+"From clawrouter.openclaw.ai. Stored encrypted on this Mac." = "From clawrouter.openclaw.ai. Stored encrypted on this Mac.";
+
+/* ZenMux */
+"A Management API key from zenmux.ai. An ordinary API key won't work. Stored encrypted on this Mac." = "A Management API key from zenmux.ai. An ordinary API key won't work. Stored encrypted on this Mac.";
+
+/* v0 */
+"From v0.app. Stored encrypted on this Mac." = "From v0.app. Stored encrypted on this Mac.";
+
+/* DevPass */
+"An API key from llmgateway.io. Stored encrypted on this Mac." = "An API key from llmgateway.io. Stored encrypted on this Mac.";
+
+/* DeepInfra */
+"From deepinfra.com. Stored encrypted on this Mac." = "From deepinfra.com. Stored encrypted on this Mac.";
+
+/* Vercel AI Gateway */
+"An AI Gateway API key from vercel.com. Stored encrypted on this Mac." = "An AI Gateway API key from vercel.com. Stored encrypted on this Mac.";
+/* Alibaba Coding Plan */
+"From the Coding Plan page in Model Studio. Stored encrypted on this Mac." = "From the Coding Plan page in Model Studio. Stored encrypted on this Mac.";
+
+/* Alibaba Token Plan */
+"Bailian CLI" = "Bailian CLI";
+"Runs the Bailian CLI (bl) with its saved login. Pulse does not read or store its credentials." = "Runs the Bailian CLI (bl) with its saved login. Pulse does not read or store its credentials.";
+"Uses the login the Bailian CLI already saved." = "Uses the login the Bailian CLI already saved.";
+/* WorkBuddy */
+"Optional while the WorkBuddy app is open and signed in. To paste by hand, put the same request's User-Agent after the Cookie. Stored encrypted on this Mac." = "Optional while the WorkBuddy app is open and signed in. To paste by hand, put the same request's User-Agent after the Cookie. Stored encrypted on this Mac.";
+"Asks the WorkBuddy app while it is open. Otherwise uses a browser session you import in Settings, which may ask for browser Keychain access." = "Asks the WorkBuddy app while it is open. Otherwise uses a browser session you import in Settings, which may ask for browser Keychain access.";
+"Asks the WorkBuddy app while it is open, else uses the browser session." = "Asks the WorkBuddy app while it is open, else uses the browser session.";
+"Asks only the WorkBuddy app, with its own sign-in, while it is open." = "Asks only the WorkBuddy app, with its own sign-in, while it is open.";
+"Open the service's app to see usage." = "Open the service's app to see usage.";
+/* Open Design */
+"Reads your open-design.ai sign-in from a browser when you press Read, or else the login the Open Design app saved in ~/.amr. Either is sent only to open-design.ai." = "Reads your open-design.ai sign-in from a browser when you press Read, or else the login the Open Design app saved in ~/.amr. Either is sent only to open-design.ai.";
+/* Nous Portal */
+"Reads the Nous Portal login Hermes Agent saved in ~/.hermes. No Keychain prompt." = "Reads the Nous Portal login Hermes Agent saved in ~/.hermes. No Keychain prompt.";
+"Hermes Agent's login" = "Hermes Agent's login";
+"Uses the login Hermes Agent already saved." = "Uses the login Hermes Agent already saved.";
+
+/* Hugging Face */
+"Uses a token entered in Settings, or reads the one hf auth login saved in ~/.cache/huggingface. No Keychain prompt." = "Uses a token entered in Settings, or reads the one hf auth login saved in ~/.cache/huggingface. No Keychain prompt.";
+"From huggingface.co/settings/tokens. Stored encrypted on this Mac." = "From huggingface.co/settings/tokens. Stored encrypted on this Mac.";
+
+/* Moonshot */
+"From the Kimi Open Platform console, international or China. Stored encrypted on this Mac." = "From the Kimi Open Platform console, international or China. Stored encrypted on this Mac.";
+
+/* TrustedRouter */
+"An inference API key from trustedrouter.com. Stored encrypted on this Mac." = "An inference API key from trustedrouter.com. Stored encrypted on this Mac.";
+
+/* SiliconFlow */
+"From cloud.siliconflow.com, the international console. Stored encrypted on this Mac." = "From cloud.siliconflow.com, the international console. Stored encrypted on this Mac.";
+/* SiliconFlow (China) */
+"Copied from your browser. To paste it by hand, copy the Cookie header of a request to cloud.siliconflow.cn. Stored encrypted on this Mac." = "Copied from your browser. To paste it by hand, copy the Cookie header of a request to cloud.siliconflow.cn. Stored encrypted on this Mac.";
+
+/* Tripo */
+"From the API Keys page of the Tripo console. Stored encrypted on this Mac." = "From the API Keys page of the Tripo console. Stored encrypted on this Mac.";
+"%@ credits" = "%@ credits";
+"%@ credits, %@ reserved" = "%1$@ credits, %2$@ reserved";
+
+/* Meshy */
+"From the API Keys page on meshy.ai. Stored encrypted on this Mac." = "From the API Keys page on meshy.ai. Stored encrypted on this Mac.";
+
+/* Codebuff */
+"Uses a key entered in Settings, or reads the login the codebuff CLI saved in ~/.config/manicode. No Keychain prompt." = "Uses a key entered in Settings, or reads the login the codebuff CLI saved in ~/.config/manicode. No Keychain prompt.";
+"From codebuff.com. Optional — Pulse can use the login the codebuff CLI saved. Stored encrypted on this Mac." = "From codebuff.com. Optional — Pulse can use the login the codebuff CLI saved. Stored encrypted on this Mac.";
+
+/* Venice */
+"From venice.ai's API settings. Stored encrypted on this Mac." = "From venice.ai's API settings. Stored encrypted on this Mac.";
+
+/* TypeSafe */
+"Uses the Cookie header you paste in Settings. No Keychain prompt." = "Uses the Cookie header you paste in Settings. No Keychain prompt.";
+"The Cookie header of a request to console.typesafe.ai/settings/billing. Stored encrypted on this Mac." = "The Cookie header of a request to console.typesafe.ai/settings/billing. Stored encrypted on this Mac.";
+
+/* xAI API */
+"TeamID:ManagementKey, from console.x.ai. An inference key won't work. Stored encrypted on this Mac." = "TeamID:ManagementKey, from console.x.ai. An inference key won't work. Stored encrypted on this Mac.";
+
+/* Billing groups */
+"Subscriptions" = "Subscriptions";
+"API and pay-as-you-go" = "API and pay-as-you-go";
+"Enabled" = "Enabled";
+"The money left, with no ring. There is no allowance to measure against." = "The money left, with no ring. There is no allowance to measure against.";
+
+/* Codex reset credits */
+"Reset credits on the card" = "Reset credits on the card";
+"How many limit reset credits are left, and when the next one expires. Asks Codex's app server on every refresh." = "How many limit reset credits are left, and when the next one expires. Asks Codex's app server on every refresh.";
+"Not available" = "Not available";
+"codex not found" = "codex not found";
+"Show usage in the menu bar" = "Show usage in the menu bar";
+"A ring's mark and figure beside the icon, red past the warning line." = "A ring's mark and figure beside the icon, red past the warning line.";
+"Usage" = "Usage";
+"Menu bar shows" = "Menu bar shows";
+"An account switched off falls back to the fullest ring." = "An account switched off falls back to the fullest ring.";
+"Fullest ring" = "Fullest ring";
+"Menu bar style" = "Menu bar style";
+"Figure" = "Figure";
+"Ring" = "Ring";
+"Open %@ usage page" = "Open %@ usage page";
+"Overview" = "Overview";
+"Updated just now" = "Updated just now";
+"Updated %@" = "Updated %@";
+"Estimated from token counts at API prices." = "Estimated from token counts at API prices.";
+"Reading local records…" = "Reading local records…";
+"Usage credits" = "Credits";
+"%@ remaining" = "%@ remaining";
+"Split" = "Split";
+"Short: day" = "Day";
+"Short: week" = "Wk";
+"Short: month" = "Mo";
+"Start windows automatically" = "Start windows automatically";
+"Start a new window" = "Start a new window";
+"When the 5-hour window isn't counting down, sends “hi” to Haiku through Claude Code. Nothing is saved. A failure is notified once and not retried until the next reset." = "When the 5-hour window isn't counting down, sends “hi” to Haiku through Claude Code. Nothing is saved. A failure is notified once and not retried until the next reset.";
+"When the 5-hour or weekly window isn't counting down, sends “hi” to the cheapest model through Codex. Nothing is saved. A failure is notified once and not retried until the next reset." = "When the 5-hour or weekly window isn't counting down, sends “hi” to the cheapest model through Codex. Nothing is saved. A failure is notified once and not retried until the next reset.";
+"Couldn't start the window" = "Couldn't start the window";
+"The tool didn't answer in time. No retry until the next reset." = "The tool didn't answer in time. No retry until the next reset.";
+"The message didn't go through; check that the tool is signed in. No retry until the next reset." = "The message didn't go through; check that the tool is signed in. No retry until the next reset.";
+"The command-line tool wasn't found. No retry until the next reset." = "The command-line tool wasn't found. No retry until the next reset.";
+"Only between" = "Only between";
+"Starts outside these hours wait until they begin. Shared by Claude Code and Codex." = "Starts outside these hours wait until they begin. Shared by Claude Code and Codex.";
+"Last started" = "Last started";
+"Use at your own risk" = "Use at your own risk";
+"I understand the risk, turn it on" = "I understand the risk, turn it on";
+"This is not an Anthropic feature. Starting windows automatically may be treated as getting around usage limits, and your account could be restricted or suspended. Pulse sends one short message through Claude Code and is not responsible for what happens to your account." = "This is not an Anthropic feature. Starting windows automatically may be treated as getting around usage limits, and your account could be restricted or suspended. Pulse sends one short message through Claude Code and is not responsible for what happens to your account.";
+"This is not an OpenAI feature. Starting windows automatically may be treated as getting around usage limits, and your account could be restricted or suspended. Pulse sends one short message through Codex and is not responsible for what happens to your account." = "This is not an OpenAI feature. Starting windows automatically may be treated as getting around usage limits, and your account could be restricted or suspended. Pulse sends one short message through Codex and is not responsible for what happens to your account.";
+"Not started yet" = "Not started yet";
+"%@ · the command-line tool was not found" = "%@ · the command-line tool was not found";
+"%@ · it did not go through; check the tool is signed in" = "%@ · it did not go through; check the tool is signed in";
+"%@ · it did not answer in time" = "%@ · it did not answer in time";
+
+"Detailed card" = "Detailed card";
+"On this Mac" = "On this Mac";
+"7 days" = "7 days";
+"31 days" = "31 days";
+"Whole account" = "Whole account";
+"Couldn't read the history." = "Couldn't read the history.";
+"From %@, for the whole account." = "From %@, for the whole account.";
+"Adds the plan and when the figures were read." = "Adds the plan and when the figures were read.";
+"Adds the plan, when the figures were read and the account's usage over the last month." = "Adds the plan, when the figures were read and the account's usage over the last month.";
+"Adds the plan, when the figures were read and, with Token spend on, this Mac's recent activity." = "Adds the plan, when the figures were read and, with “Read local usage records” on, this Mac's recent activity.";
+"Estimated value %@ · %@ used" = "Estimated value %@ · %@ used";
+"Cache hit rate" = "Cache hit rate";
+"Models" = "Models";
+"Share" = "Share";
+"Cache hit" = "Cache hit";
+"Tokens/s" = "Tokens/s";
+"First token" = "First token";
+"Share and cache hit cover the last 31 days." = "Share and cache hit cover the last 31 days.";
+"Share and cache hit cover the last 31 days; tokens per second only the last 24 hours, from sending a request to the end of its reply." = "Share and cache hit cover the last 31 days; tokens per second only the last 24 hours, from sending a request to the end of its reply.";
+"Too few replies in the last 24 hours to time." = "Too few replies in the last 24 hours to time.";
+"First token is Codex's own measure of how long a turn waited for it." = "First token is Codex's own measure of how long a turn waited for it.";
+"Claude Code's first token is worked out from how long a reply's opening thinking or tool call streamed; a reply that opens with text has none." = "Claude Code's first token is worked out from how long a reply's opening thinking or tool call streamed; a reply that opens with text has none.";
+"%@ s" = "%@ s";
+"Trends" = "Trends";
+"Average %@" = "Average %@";
+"Not enough data in this span." = "Not enough data in this span.";
+"Prompt cache (%@)" = "Prompt cache (%@)";
+"%@ left" = "%@ left";
+"Expired" = "Expired";
+"Last step's speed" = "Last step's speed";
+"Card contents" = "Card contents";
+"Choose what the card shows" = "Choose what the card shows";
+"%@ of %@ shown." = "%@ of %@ shown.";
+"Update time" = "Update time";
+"Quota amounts" = "Quota amounts";
+"Today, 7 days and 31 days" = "Today, 7 days and 31 days";
+"31-day chart" = "31-day chart";
+"Needs Token spend on." = "Needs “Read local usage records” on.";
+"Asks Codex's app server on every refresh." = "Asks Codex's app server on every refresh.";
+"Turn on Today, 7 days and 31 days under Card contents to see the request log on the card." = "Turn on Today, 7 days and 31 days under Card contents to see the request log on the card.";
+"≈ %@ tok/s · %@" = "≈ %@ tok/s · %@";
+"Prompt cache · %@ chats" = "Prompt cache · %@ chats";
+"Soonest in %@" = "Soonest in %@";
+"Prompt cache" = "Prompt cache";
+"No conversation is holding a cache" = "No conversation is holding a cache";
+"Untitled conversation" = "Untitled conversation";
+"Codex review" = "Codex review";
+"%@ cache" = "%@ cache";
+"Last used %@" = "Last used %@";
+"The latest one's cache lapsed at %@." = "The latest one's cache lapsed at %@.";
+"From Claude Code's records: a cache lasts an hour or five minutes from the last request that used it. Switching model, changing tools or compacting starts a new one. Subagents are not included." = "From Claude Code's records: a cache lasts an hour or five minutes from the last request that used it. Switching model, changing tools or compacting starts a new one. Subagents are not included.";
+"Usage panel in the menu" = "Usage panel in the menu";
+"The menu opens on an overview of every account, with a tab for each." = "The menu opens on an overview of every account, with a tab for each.";
+"OpenCode console" = "OpenCode console";
+"Account request log" = "Account request log";
+"Kept. The detailed card reads every request on the account with it." = "Kept. The detailed card reads every request on the account with it.";
+"No OpenCode console session found. Sign in at opencode.ai first." = "No OpenCode console session found. Sign in at opencode.ai first.";
+"Costs as %@ charged them, for the whole account." = "Costs as %@ charged them, for the whole account.";
+"The console session has expired. Read it again in Settings." = "The console session has expired. Read it again in Settings.";
+"OpenCode's console keeps 30 days of requests: every machine and app on the account, and what each cost. It also gives the plan's limits when no key is set or the key is refused. Pulse keeps only the console's sign-in cookies, encrypted on this Mac." = "OpenCode's console keeps 30 days of requests: every machine and app on the account, and what each cost. It also gives the plan's limits when no key is set or the key is refused. Pulse keeps only the console's sign-in cookies, encrypted on this Mac.";
+"Read from %@ · workspace %@." = "Read from %@ · workspace %@.";
+"The console turned this session away. Sign in again at opencode.ai, then read it again." = "The console turned this session away. Sign in again at opencode.ai, then read it again.";
+"Read from %@, but the console didn't answer. It will be tried again on the next refresh." = "Read from %@, but the console didn't answer. It will be tried again on the next refresh.";
+"Reading the account's records…" = "Reading the account's records…";
+"From %@'s request log for the whole account — every machine and every app that uses it — with what each request was charged. The log keeps 30 days." = "From %@'s request log for the whole account — every machine and every app that uses it — with what each request was charged. The log keeps 30 days.";
+
+"From %@'s console for the whole account — every key and every machine — with what was charged, day by day. Pulse reads the last 30 days." = "From %@'s console for the whole account — every key and every machine — with what was charged, day by day. Pulse reads the last 30 days.";
+"DeepSeek console" = "DeepSeek console";
+"Account usage" = "Account usage";
+"Kept. The usage history below and the detailed card read the whole account with it." = "Kept. The usage history below and the detailed card read the whole account with it.";
+"DeepSeek's console usage for the account: every key and machine, by day, with what was charged. It also gives the balance when no key is set or the key is refused. Pulse keeps only the console's sign-in, encrypted on this Mac." = "DeepSeek's console usage for the account: every key and machine, by day, with what was charged. It also gives the balance when no key is set or the key is refused. Pulse keeps only the console's sign-in, encrypted on this Mac.";
+"Reads Chrome, Edge, Brave, Arc and other Chromium browsers." = "Reads Chrome, Edge, Brave, Arc and other Chromium browsers.";
+"No Chromium browser was found. Sign in at platform.deepseek.com in Chrome, Edge, Brave or Arc." = "No Chromium browser was found. Sign in at platform.deepseek.com in Chrome, Edge, Brave or Arc.";
+"No DeepSeek console sign-in found. Sign in at platform.deepseek.com first." = "No DeepSeek console sign-in found. Sign in at platform.deepseek.com first.";
+"The console turned this sign-in away. Sign in again at platform.deepseek.com, then read it again." = "The console turned this sign-in away. Sign in again at platform.deepseek.com, then read it again.";
+
+"Period" = "Period";
+"Service status" = "Service status";
+"Current status" = "Current status";
+"Operational" = "Operational";
+"Degraded performance" = "Degraded performance";
+"Partial outage" = "Partial outage";
+"Full outage" = "Full outage";
+"Under maintenance" = "Under maintenance";
+"Unrecognised status" = "Unrecognised status";
+"Couldn't read the status page." = "Couldn't read the status page.";
+"Status page" = "Status page";
+"As %@ reports it on its status page, read when this page opens and every five minutes while it stays open." = "From %@'s status page, read when this page opens and every five minutes.";
+"90 days ago" = "90 days ago";
+"%@ days ago" = "%@ days ago";
+"Now" = "Now";
+"%@ uptime" = "%@ uptime";
+"No data" = "No data";
+"When a service is down" = "When a service is down";
+"From each provider's own status page, for the providers you have switched on and only about what their accounts run on." = "From each provider's own status page, for the providers you have switched on and only about what their accounts run on.";
+"%@ reports %@." = "%@ reports %@.";
+"Back to normal: %@." = "Back to normal: %@.";
+"%@ (%@)" = "%@ (%@)";
+
+// Recap cards
+"Night owl" = "Night owl";
+"Early bird" = "Early bird";
+"Day shift" = "Day shift";
+"No set hours" = "No set hours";
+"In %@, you and AI worked through" = "In %@, you and AI worked through";
+"Active %@ of %@ days" = "Active %@ of %@ days";
+"%@ sessions" = "%@ sessions";
+"Counted from this Mac's local records · money estimated at API prices" = "Counted from this Mac's local records · money estimated at API prices";
+"Counted from this Mac's local records" = "Counted from this Mac's local records";
+"Figures are to date." = "Figures are to date.";
+"The cache hit rate leaves out %@ of the tokens, whose counts are incomplete." = "The cache hit rate leaves out %@ of the tokens, whose counts are incomplete.";
+"%@ of the tokens came from tools that record no time of day and are not in the hours." = "%@ of the tokens came from tools that record no time of day and are not in the hours.";
+"Records on this Mac begin on %@; days before it are not counted." = "Records on this Mac begin on %@; days before it are not counted.";
+"The plan price is counted from %@, when records on this Mac begin." = "The plan price is counted from %@, when records on this Mac begin.";
+"Some work had no published price, so the money is a floor." = "Some work had no published price, so the money is a floor.";
+"Some tools' counts may be missing, so the total is a floor." = "Some tools' counts may be missing, so the total is a floor.";
+"Project %@" = "Project %@";
+"%@ a day on average" = "%@ a day on average";
+"Estimated at API prices" = "Estimated at API prices";
+"Subscription payback" = "Subscription payback";
+"Paid %@ · used %@" = "Paid %@ · used %@";
+"Every day" = "Every day";
+"Darker days used more" = "Darker days used more";
+"Month by month" = "Month by month";
+"Rhythm of the day" = "Rhythm of the day";
+"Peak %@" = "Peak %@";
+"%@ of it came between %@ and %@." = "%1$@ of it came between %2$@ and %3$@.";
+"Model ranking" = "Model ranking";
+"By token share" = "By token share";
+"Other" = "Other";
+"%@ agents" = "%@ agents";
+"Reading repeated context from the cache took about %@ off the API price" = "Reading repeated context from the cache took about %@ off the API price";
+"days" = "days";
+"Still going · longest %@" = "Still going · longest %@";
+"Top projects" = "Top projects";
+"In %@," = "In %@,";
+"%@ AI tools coded with you." = "%@ AI tools coded with you.";
+"One AI tool coded with you." = "One AI tool coded with you.";
+"%@ more: %@" = "%1$@ more: %2$@";
+"Worked beside you" = "Worked beside you";
+"Turn the page to see what you made together" = "Turn the page to see what you made together";
+"is your busiest hour of the day." = "is your busiest hour of the day.";
+"On a plan of %@ a month, you used" = "On a plan of %@ a month, you used";
+"Payback" = "Payback";
+"You paid" = "You paid";
+"You used" = "You used";
+"Where the money went" = "Where the money went";
+"The cache took off the API price" = "API cost saved by the cache";
+"Estimated at each model's published API price. The plan price is the one you typed in Pulse." = "Estimated at each model's published API price. The plan price is the one you typed in Pulse.";
+"Figures are to date, and the plan price is prorated by the days so far." = "Figures are to date, and the plan price is prorated by the days so far.";
+"That was" = "That was";
+"your %@." = "your %@.";
+"So far, this is" = "So far, this is";
+"Check back when %@ is over" = "Check back when %@ is over";
+"Tokens" = "Tokens";
+"Sessions" = "Sessions";
+"Most used" = "Most used";
+"Your type" = "Your type";
+"See you in %@" = "See you in %@";
+"Your busiest month" = "Your busiest month";
+"vs same period in %@" = "vs same period in %@";
+"per day vs %@" = "per day vs %@";
+"Tokens · to %@" = "Tokens · to %@";
+"Estimated at API prices · daily" = "Estimated at API prices · daily";
+"Estimated at API prices · monthly" = "Estimated at API prices · monthly";
+"%@ per active day" = "%@ per active day";
+"Tools" = "Tools";
+"Every day of %@" = "Every day of %@";
+"Busiest %@ · %@" = "Busiest %@ · %@";
+
+// Recap window, entry points and notification
+"Monthly Recap" = "Monthly Recap";
+"Yearly Recap" = "Yearly Recap";
+"Usage recaps" = "Usage recaps";
+"Shareable cards for a day, a week, a month or a year, from this Mac's records." = "Shareable cards for a day, a week, a month or a year, from this Mac's records.";
+"When a recap is ready" = "When a recap is ready";
+"Last month's recap, at the start of the month. Needs Token spend reading." = "Last month's recap, at the start of the month. Needs “Read local usage records”.";
+"Your %@ recap is ready" = "Your %@ recap is ready";
+"The recap needs Token spend" = "The recap needs “Read local usage records”";
+"Turn on Token spend reading to build it." = "Turn on “Read local usage records” to build it.";
+"Open Token spend" = "Open Token spend";
+"The records could not be read." = "The records could not be read.";
+"No records for %@" = "No records for %@";
+"Nothing in this Mac's usage records falls in this period." = "Nothing in this Mac's usage records falls in this period.";
+"The first read of a long history can take a minute or two." = "The first read of a long history can take a minute or two.";
+"Month" = "Month";
+"Year" = "Year";
+"Monthly price" = "Monthly price";
+"Only used for the payback card. Leave it empty to leave that card out." = "Only used for the payback card. Leave it empty to leave that card out.";
+"Privacy" = "Privacy";
+"Hide project names" = "Hide project names";
+"Save image" = "Save image";
+"Save all" = "Save all";
+"Copy image" = "Copy image";
+"Share image" = "Share image";
+"Couldn't make the image." = "Couldn't make the image.";
+"Saved" = "Saved";
+"Save here" = "Save here";
+"Token activity" = "Token activity";
+"Daily" = "Daily";
+"Weekly" = "Weekly";
+"Cumulative" = "Cumulative";
+"%@ tokens in the last 12 months" = "%@ tokens in the last 12 months";
+"%@ over the last 12 months, %@ active days" = "%@ over the last 12 months, %@ active days";
+"Less" = "Less";
+"More" = "More";
+"Total through %@" = "Total through %@";
+
+// Recap cards, redesigned: opener, calendar, timetable and payback
+"In all" = "In all";
+"tool" = "tool";
+"tools" = "tools";
+"%@ active days" = "%@ active days";
+"1 active day" = "1 active day";
+"1 day" = "1 day";
+"day" = "day";
+"1 session" = "1 session";
+"1 agent" = "1 agent";
+"Active %@ of 1 day" = "Active %@ of 1 day";
+"Used %@ · top tool" = "Used %@ · top tool";
+"Which days · days used · token share" = "Which days · days used · token share";
+"Which months · days used · token share" = "Which months · days used · token share";
+"Darker days used more · dashed days had none" = "Darker days used more · dashed days had none";
+"By week" = "By week";
+"Busiest week: %@" = "Busiest week: %@";
+"Weekdays and weekends" = "Weekdays and weekends";
+"Average per active day: %@" = "Average per active day: %@";
+"Weekdays %@" = "Weekdays %@";
+"Weekends %@" = "Weekends %@";
+"%@ weekdays, used on %@ of them" = "%@ weekdays, used on %@ of them";
+"%@ weekend days, used on %@ of them" = "%@ weekend days, used on %@ of them";
+"Earliest start" = "Earliest start";
+"The earliest hour after 5 AM with any work" = "The earliest hour after 5 AM with any work";
+"Finishes latest" = "Finishes latest";
+"One night ran past midnight" = "One night ran past midnight";
+"%@ nights ran past midnight" = "%@ nights ran past midnight";
+"%@ to %@" = "%1$@ to %2$@";
+"of your usage fell in these hours" = "of your usage fell in these hours";
+"Four parts of the day" = "Four parts of the day";
+"Small hours" = "Small hours";
+"Morning" = "Morning";
+"Afternoon" = "Afternoon";
+"Evening" = "Evening";
+"Busiest: %@" = "Busiest: %@";
+"Busiest on average: %@" = "Busiest on average: %@";
+"24 hours" = "24 hours";
+"Seven days of the week" = "Seven days of the week";
+"For every %@ of subscription, you used %@ of API value" = "For every %@ of subscription, you used %@ of API value";
+"%@× the estimate" = "%@× the estimate";
+"Most expensive day" = "Most expensive day";
+"Per million tokens" = "Per million tokens";
+"Cache hit %@" = "Cache hit %@";
+"The cache" = "The cache";
+"Repeated context is read straight from the cache" = "Repeated context is read straight from the cache";
+"Without the cache" = "Without the cache";
+"With the cache" = "With the cache";
+"Spent by day" = "Spent by day";
+"Spent by month" = "Spent by month";
+"Unclassified" = "Unclassified";
+"These records do not report this token category separately." = "These records do not report this token category separately.";
+"Reported tokens without a usable category breakdown." = "Reported tokens without a usable category breakdown.";
+
+// Currency (Settings → General)
+"Currency" = "Currency";
+"Show estimates in" = "Show estimates in";
+"For amounts estimated from API prices. Balances a provider reports keep its currency." = "For amounts estimated from API prices. Balances a provider reports keep its currency.";
+"Exchange rate" = "Exchange rate";
+"Rate source" = "Rate source";
+"Your rate is used. Clear the field to use the day's rate." = "Your rate is used. Clear the field to use the day's rate.";
+"The day's rate, updated %@. Type a rate to use your own." = "The day's rate, updated %@. Type a rate to use your own.";
+"No rate yet, so estimates stay in US dollars. Type a rate, or wait for the day's." = "No rate yet, so estimates stay in US dollars. Type a rate, or wait for the day's.";
+"US dollar" = "US dollar";
+"Chinese yuan" = "Chinese yuan";
+"Hong Kong dollar" = "Hong Kong dollar";
+"New Taiwan dollar" = "New Taiwan dollar";
+"Japanese yen" = "Japanese yen";
+"South Korean won" = "South Korean won";
+"Russian rouble" = "Russian rouble";
+
+// Connection diagnostics: server replies
+"Server replies" = "Server replies";
+"Copy replies" = "Copy replies";
+"No reply" = "No reply";
+"Credentials are hidden. A reply can show an email or balance, so it stays out of shared diagnostics." = "Credentials are hidden. A reply can show an email or balance, so it stays out of shared diagnostics.";
+"%@ bytes, not text" = "%@ bytes, not text";
+
+// Service status: why a read failed
+"No request was made." = "No request was made.";
+"The page answered, but not with anything Pulse reads for this provider." = "The page answered, but not with anything Pulse reads for this provider.";
+"The page answered HTTP %@." = "The page answered HTTP %@.";
+
+// Recap: day and week
+"Daily Recap" = "Daily Recap";
+"Weekly Recap" = "Weekly Recap";
+"Day" = "Day";
+"Week" = "Week";
+"Earlier" = "Earlier";
+"Later" = "Later";
+"On %@, you and AI worked through" = "On %@, you and AI worked through";
+"Over %@, you and AI worked through" = "Over %@, you and AI worked through";
+"On %@," = "On %@,";
+"Over %@," = "Over %@,";
+"Check back when the day is over" = "Check back when the day is over";
+"See you tomorrow" = "See you tomorrow";
+"Check back when the week is over" = "Check back when the week is over";
+"See you next week" = "See you next week";
+"vs the day before" = "vs the day before";
+"vs the same days last week" = "vs the same days last week";
+"vs the week before" = "vs the week before";
+"per day vs the week before" = "per day vs the week before";
+"That was your day." = "That was your day.";
+"So far, this is your day." = "So far, this is your day.";
+"That was your week." = "That was your week.";
+"So far, this is your week." = "So far, this is your week.";
+"Tokens · so far today" = "Tokens · so far today";
+"Top tool" = "Top tool";
+"Tokens · token share" = "Tokens · token share";
+"The plan price is the monthly price prorated by the days of this period." = "The plan price is the monthly price prorated by the days of this period.";
+"Experimental" = "Experimental";
+"Liquid docking" = "Liquid docking";
+"Parts from and snaps to edges like a drop, and lags a little while dragged." = "Parts from and snaps to edges like a drop, and lags a little while dragged.";
+"These features are still being tuned and may change or be removed." = "These features are still being tuned and may change or be removed.";
+"Test notification" = "Test notification";
+"Send" = "Send";
+"Sends one now, so you can see that notifications reach you." = "Sends one now, so you can see that notifications reach you.";
+"Sent. If nothing appeared, check Focus and System Settings › Notifications." = "Sent. If nothing appeared, check Focus and System Settings › Notifications.";
+"This is a test notification. Pulse's notifications look like this." = "This is a test notification. Pulse's notifications look like this.";
+"Pulse has not been allowed to post notifications yet. Press Send again to be asked." = "Pulse has not been allowed to post notifications yet. Press Send again to be asked.";
+
+/* Robot in the ring (Open Bot Avatar figures) */
+"Robot in the ring" = "Robot in the ring";
+
+/* Robot colour, personality and shape */
+"Robot colour" = "Robot colour";
+"Robot figure" = "Robot figure";
+"Every figure shows the same states." = "Every figure shows the same states.";
+"Replaces the provider's mark and shows what this account is doing. The figures are Open Bot Avatar by Dominik Scholz." = "Replaces the provider's mark and shows what this account is doing. The figures are Open Bot Avatar by Dominik Scholz.";
+"The robot figures in the rings and their motion are Open Bot Avatar by Dominik Scholz, under the MIT License. Its code runs as it is; the fur is drawn by a Metal port of its renderer." = "The robot figures in the rings and their motion are Open Bot Avatar by Dominik Scholz, under the MIT License. Its code runs as it is; the fur is drawn by a Metal port of its renderer.";
+"Controller" = "Controller";
+"Barbell" = "Barbell";
+"Mug" = "Mug";
+"Lightbulb" = "Lightbulb";
+"Speech bubble" = "Speech bubble";
+"Sprout" = "Sprout";
+"Watering can" = "Watering can";
+"Book" = "Book";
+"Brain" = "Brain";
+"Bull" = "Bull";
+"Bunny" = "Bunny";
+"Camera" = "Camera";
+"Cat" = "Cat";
+"Egg" = "Egg";
+"Ghost" = "Ghost";
+"Magnifying glass" = "Magnifying glass";
+"Paintbrush" = "Paintbrush";
+"Palette" = "Palette";
+"Rocket" = "Rocket";
+"Shield" = "Shield";
+"Star" = "Star";
+"Witch's hat" = "Witch's hat";
+"Chosen so that neighbouring robots differ." = "Chosen so that neighbouring robots differ.";
+"A colour of your own. The ring keeps its colour." = "A colour of your own. The ring keeps its colour.";
+"The provider's own colour. Where it has none, one that differs from neighbouring robots." = "The provider's own colour. Where it has none, one that differs from neighbouring robots.";
+"Material" = "Material";
+"Flat" = "Flat";
+"Fluffy" = "Fluffy";
+"A note from the developer" = "A note from the developer";
+"Don't show again" = "Don't show again";
+"Close" = "Close";
+
+/* Star request: StarRequestBanner, AboutPane */
+"You have used Pulse for two weeks. If it has been useful, a star on GitHub helps others find it." = "You have used Pulse for two weeks. If it has been useful, a star on GitHub helps others find it.";
+"Star on GitHub" = "Star on GitHub";
+"Support Pulse on Afdian" = "Support Pulse on Afdian";
+"Stars help other people find Pulse." = "Stars help other people find Pulse.";
+
+/* Read usage from: every provider's route, picked or stated (2026-12-02) */
+"Uses the GitHub account you sign in to below." = "Uses the GitHub account you sign in to below.";
+"API key and address" = "API key and address";
+"Asks the address you enter below, with its key." = "Asks the address you enter below, with its key.";
+"Uses the session read from your browser below." = "Uses the session read from your browser below.";
+"Uses the key you enter below." = "Uses the key you enter below.";
+"Saved login" = "Saved login";
+"Sign-in in Pulse" = "Sign-in in Pulse";
+"IDE's saved quota" = "IDE's saved quota";
+"Grok Build app's login" = "Grok Build app's login";
+"Uses the key when it answers, else the console session." = "Uses the key when it answers, else the console session.";
+"Uses the browser session, else the login the Open Design app saved." = "Uses the browser session, else the login the Open Design app saved.";
+"Reads the quota the IDE saved, else asks JetBrains once you sign in." = "Reads the quota the IDE saved, else asks JetBrains once you sign in.";
+"Uses your Grok Build sign-in in Pulse, else the Grok Build app's login." = "Uses your Grok Build sign-in in Pulse, else the Grok Build app's login.";
+"Uses the key you entered, else the login saved on this Mac." = "Uses the key you entered, else the login saved on this Mac.";
+"Uses the key you entered, or the one OpenCode saved." = "Uses the key you entered, or the one OpenCode saved.";
+"Uses only the key you entered." = "Uses only the key you entered.";
+"Uses the key file a GLM tool saved on this Mac." = "Uses the key file a GLM tool saved on this Mac.";
+"Uses the login %@ saved on this Mac." = "Uses the login %@ saved on this Mac.";
+"Reads only the quota the IDE saved." = "Reads only the quota the IDE saved.";
+"Asks JetBrains with the account you signed in to." = "Asks JetBrains with the account you signed in to.";
+"Asks Grok Build with the account you signed in to." = "Asks Grok Build with the account you signed in to.";
+
+/* Model prices you set (2026-12-02) */
+"From this Mac's %@ logs, priced at published API rates." = "From this Mac's %@ logs, priced at published API rates.";
+"Read from local records and exports, priced at published API rates." = "Read from local records and exports, priced at published API rates.";
+"Usage records, estimated at published API rates—not an actual bill." = "Usage records, estimated at published API rates.";
+"Some models use prices you set." = "Some models use prices you set.";
+"Price" = "Price";
+"Set a price…" = "Set a price…";
+"Change…" = "Change…";
+"Restore default" = "Restore default";
+"Cache write" = "Cache write";
+"US dollars per million tokens. A cache rate left empty is charged at the input rate." = "US dollars per million tokens. A cache rate left empty is charged at the input rate.";
+"Set by you. Every amount for this model uses it." = "Set by you. Every amount for this model uses it.";
+"The published rate, from models.dev." = "The published rate, from models.dev.";
+"The rate on the maker's own price page." = "The rate on the maker's own price page.";
+"Reading prices…" = "Reading prices…";
+"No published price, so its tokens are counted without money. Set one to price them." = "No published price, so its tokens are counted without money. Set one to price them.";
+"Optional" = "Optional";
+"Prices you set" = "Prices you set";
+"Restore every default" = "Restore every default";
+"Restore all" = "Restore all";
+
+/* Quota usage curve (#138) */
+"Usage curve" = "Usage curve";
+"Current window" = "Current window";
+"Limit" = "Limit";
+"Waiting for another reading…" = "Waiting for another reading…";
+"At least two readings are needed to draw a curve." = "At least two readings are needed to draw a curve.";
+"Started at %@ left" = "Started at %@ left";
+"Started at %@ used" = "Started at %@ used";
+"From %@ left to %@ left." = "From %@ left to %@ left.";
+"From %@ used to %@ used." = "From %@ used to %@ used.";
+
+/* Antigravity ACP */
+"Antigravity ACP folders" = "Antigravity ACP folders";
+"Add missing sessions here. ACP usage counts toward Antigravity CLI." = "Add missing sessions here. ACP usage counts toward Antigravity CLI.";
+"Add Folder…" = "Add Folder…";
+"Stop scanning this folder. Files on disk and previously recorded usage are kept." = "Stop scanning this folder. Files on disk and previously recorded usage are kept.";
+"Choose a conversations folder, its parent, or a folder containing separate chats. For Paperclip, choose acpx." = "Choose a conversations folder, its parent, or a folder containing separate chats. For Paperclip, choose acpx.";
+"No conversations folder found. Choose a folder with local Antigravity sessions." = "No conversations folder found. Choose a folder with local Antigravity sessions.";
+"This folder is already on the list." = "This folder is already on the list.";
+"Pulse couldn’t read or save the folder list." = "Kota couldn’t read or save the folder list.";
+
+
+/* Apple-native menu widget & status pills */
+"7d" = "7d";
+"Month" = "Month";
+"Healthy" = "Healthy";
+"Low" = "Low";
+"Critical" = "Critical";
+"Model distribution" = "Model distribution";
+"%@ online" = "%@ online";
+"Dark" = "Dark";
