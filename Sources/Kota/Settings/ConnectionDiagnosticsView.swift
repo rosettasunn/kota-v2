@@ -97,7 +97,7 @@ struct ConnectionDiagnosticsView: View {
                 : nil
         ) {
             Text(reading.origin?.title ?? String.localized("Source not recorded"))
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
                 .foregroundStyle(PulseTheme.Color.muted)
         }
 
@@ -107,9 +107,9 @@ struct ConnectionDiagnosticsView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     ForEach(Array(diagnostic.attempts.enumerated()), id: \.offset) { _, attempt in
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(attempt.route.title).font(.system(size: 12, weight: .medium))
+                            Text(attempt.route.title).font(PulseTheme.Font.bodyMedium)
                             Text(attempt.message)
-                                .font(.system(size: 11)).foregroundStyle(PulseTheme.Color.muted)
+                                .font(PulseTheme.Font.caption).foregroundStyle(PulseTheme.Color.muted)
                         }
                     }
                 }
@@ -119,7 +119,7 @@ struct ConnectionDiagnosticsView: View {
                 // On macOS only the chevron toggles a disclosure group;
                 // the whole row has to, or clicking the title does nothing.
                 Text(localized: "Route checks")
-                    .font(.system(size: 13))
+                    .font(PulseTheme.Font.row)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .contentShape(Rectangle())
                     .onTapGesture {
@@ -134,7 +134,7 @@ struct ConnectionDiagnosticsView: View {
             DisclosureGroup(isExpanded: $showsReplies) {
                 VStack(alignment: .leading, spacing: 12) {
                     Text(localized: "Credentials are hidden. A reply can show an email or balance, so it stays out of shared diagnostics.")
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .fixedSize(horizontal: false, vertical: true)
                     ForEach(Array(diagnostic.responses.enumerated()), id: \.offset) { _, entry in
@@ -150,7 +150,7 @@ struct ConnectionDiagnosticsView: View {
                 .padding(.top, 8)
             } label: {
                 Text(localized: "Server replies")
-                    .font(.system(size: 13))
+                    .font(PulseTheme.Font.row)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .contentShape(Rectangle())
                     .onTapGesture {
@@ -197,7 +197,7 @@ struct ConnectionDiagnosticsView: View {
         Text(date.map {
             $0.formatted(.dateTime.year().month().day().hour().minute().second().locale(LocalizationSource.locale))
         } ?? String.localized("Not recorded"))
-        .font(.system(size: 12))
+        .font(PulseTheme.Font.body)
         .foregroundStyle(PulseTheme.Color.muted)
         .textSelection(.enabled)
     }
@@ -239,19 +239,19 @@ private struct ServerReplyView: View {
                     mono: true
                 )
                 Text(verbatim: "\(entry.method) \(entry.address)")
-                    .font(.system(size: 11, design: .monospaced))
+                    .font(PulseTheme.Font.captionMono)
                     .foregroundStyle(PulseTheme.Color.text)
                     .lineLimit(1)
                     .truncationMode(.middle)
                     .textSelection(.enabled)
             }
             Text(verbatim: details)
-                .font(.system(size: 11))
+                .font(PulseTheme.Font.caption)
                 .foregroundStyle(PulseTheme.Color.muted)
             if !entry.body.isEmpty {
                 ScrollView {
                     Text(verbatim: entry.body)
-                        .font(.system(size: 11, design: .monospaced))
+                        .font(PulseTheme.Font.captionMono)
                         .foregroundStyle(PulseTheme.Color.text)
                         .textSelection(.enabled)
                         .frame(maxWidth: .infinity, alignment: .leading)

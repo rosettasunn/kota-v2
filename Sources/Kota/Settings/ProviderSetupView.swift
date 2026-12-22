@@ -13,10 +13,10 @@ struct ProviderSetupView: View {
         VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 6) {
                 Text(title)
-                    .font(.system(size: 18, weight: .semibold))
+                    .font(PulseTheme.Font.hero)
                     .foregroundStyle(PulseTheme.Color.text)
                 Text(explanation)
-                    .font(.system(size: 12.5))
+                    .font(PulseTheme.Font.body)
                     .foregroundStyle(PulseTheme.Color.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -111,14 +111,14 @@ private struct ProviderSetupRow: View {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack(spacing: 8) {
                         Text(provider.displayName)
-                            .font(.system(size: 13, weight: .medium))
+                            .font(PulseTheme.Font.rowTitle)
                             .foregroundStyle(PulseTheme.Color.text)
                         if detected {
                             StatusPill(text: String.localized("Detected on this Mac"), tone: .healthy, dot: true)
                         }
                     }
                     Text(provider.monitoringAccessDescription)
-                        .font(.system(size: 11.5))
+                        .font(PulseTheme.Font.subtitle)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .fixedSize(horizontal: false, vertical: true)
                 }

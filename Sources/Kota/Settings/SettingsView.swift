@@ -100,7 +100,7 @@ struct SettingsView: View {
             }
 
             Text(verbatim: navigation.pane.title(in: settings))
-                .font(.system(size: 14.5, weight: .semibold))
+                .font(PulseTheme.Font.paneTitle)
                 .foregroundStyle(PulseTheme.Color.text)
                 .lineLimit(1)
 

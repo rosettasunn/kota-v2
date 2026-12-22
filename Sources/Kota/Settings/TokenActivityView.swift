@@ -65,7 +65,7 @@ struct TokenActivitySection: View {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack(alignment: .firstTextBaseline, spacing: 8) {
                         Text(String.localized("\(TokenCount.short(activity.total)) tokens in the last 12 months"))
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                             .monospacedDigit()
                         Spacer(minLength: 8)
@@ -77,7 +77,7 @@ struct TokenActivitySection: View {
 
                     if activity.hasPartialCounts {
                         Text(localized: "Counts may be incomplete.")
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                     }
                 }
@@ -111,7 +111,7 @@ struct TokenActivitySection: View {
             }
             Text(localized: "More")
         }
-        .font(.system(size: 10))
+        .font(PulseTheme.Font.micro)
         .foregroundStyle(PulseTheme.Color.muted)
         .accessibilityHidden(true)
     }
@@ -136,7 +136,7 @@ struct TokenActivitySection: View {
             GeometryReader { proxy in
                 ForEach(Self.placedMonths(activity.monthMarks(calendar: calendar), width: proxy.size.width, columns: columns), id: \.mark.column) { placed in
                     Text(Self.month(placed.mark.date))
-                        .font(.system(size: 10))
+                        .font(PulseTheme.Font.micro)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .fixedSize()
                         .position(x: placed.x + placed.width / 2, y: Self.labelHeight / 2)

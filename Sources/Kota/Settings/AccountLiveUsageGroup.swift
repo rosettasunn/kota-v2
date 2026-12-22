@@ -34,7 +34,7 @@ struct AccountLiveUsageGroup: View {
                         // half hour until something else redrew the view.
                         if let observed = usage.observedAt {
                             Text(observed, style: .relative)
-                                .font(.system(size: 12))
+                                .font(PulseTheme.Font.body)
                                 .foregroundStyle(PulseTheme.Color.muted)
                                 // Every other date in the app is pinned to the
                                 // language chosen in Settings; this one formats
@@ -44,7 +44,7 @@ struct AccountLiveUsageGroup: View {
                                 .environment(\.locale, LocalizationSource.locale)
                         } else {
                             Text(localized: "Not yet")
-                                .font(.system(size: 12))
+                                .font(PulseTheme.Font.body)
                                 .foregroundStyle(PulseTheme.Color.muted)
                         }
 

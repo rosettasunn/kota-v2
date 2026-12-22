@@ -39,6 +39,6 @@ Kota uses a flat, Apple-native translucent macOS design system defined in [Pulse
 
 ## Typography & Progress Bars
 
-- **Typography (`PulseTheme.Font`):** `micro (10pt medium)`, `caption (11pt)`, `section (11.5pt medium)`, `body (12pt)`, `bodyMedium (12pt medium)`, `bodySemibold (12pt semibold)`, `rowTitle (13pt medium)`, `paneTitle (14.5pt semibold)`, `metric (17pt semibold)`, `hero (20pt semibold)`, `display (28pt semibold)`. All numeric values use `.monospacedDigit()`.
+- **Typography (`PulseTheme.Font`):** All UI text uses semantic tokens on `PulseTheme.Font` (`micro`, `microMedium`, `microSemibold`, `pill`, `pillSemibold`, `pillMono`, `caption`, `captionMono`, `captionSemibold`, `subtitle`, `section`, `body`, `bodyMedium`, `bodySemibold`, `row`, `rowTitle`, `rowSemibold`, `paneTitle`, `metric`, `hero`, `display`). Zero hardcoded `.font(.system(size: ...))` calls remain outside dynamic SF Symbol sizing in `PulseIcon`. All numeric values use `.monospacedDigit()`.
 - **Progress bars (`UsageBar`):** Heights are centralized on `UsageBar` (`regularContinuousHeight = 5.5` / `regularSegmentedHeight = 9`, `compactContinuousHeight = 4.5` / `compactSegmentedHeight = 8`).
 - **Settings controls:** Row choice pickers uniformly use `.pickerStyle(.menu)` capped at `SettingsLayout.controlWidth` (`180pt`). Segmented controls are reserved for view switching (e.g. `Token activity`, popover spend range).

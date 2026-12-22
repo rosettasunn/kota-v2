@@ -159,10 +159,10 @@ struct ChartTooltipCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
             Text(title)
-                .font(.system(size: 10))
+                .font(PulseTheme.Font.micro)
                 .foregroundStyle(PulseTheme.Color.muted)
             Text(verbatim: value)
-                .font(.system(size: 12, weight: .semibold))
+                .font(PulseTheme.Font.bodySemibold)
                 .monospacedDigit()
         }
         .fixedSize(horizontal: false, vertical: true)

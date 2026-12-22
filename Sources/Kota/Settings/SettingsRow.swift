@@ -111,12 +111,12 @@ struct SettingsRow<Control: View>: View {
 
             VStack(alignment: .leading, spacing: 3) {
                 Text(title)
-                    .font(.system(size: 13, weight: .medium))
+                    .font(PulseTheme.Font.rowTitle)
                     .foregroundStyle(PulseTheme.Color.text)
 
                 if let subtitle, !subtitle.isEmpty {
                     Text(subtitle)
-                        .font(.system(size: 11.5))
+                        .font(PulseTheme.Font.subtitle)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .fixedSize(horizontal: false, vertical: true)
                 }

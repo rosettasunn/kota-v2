@@ -130,7 +130,7 @@ struct MenuDashboard: View {
                     .frame(width: 6, height: 6)
 
                 Text(verbatim: "Kota")
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(PulseTheme.Font.bodySemibold)
                     .foregroundStyle(PulseTheme.Color.text)
             }
 
@@ -189,7 +189,7 @@ struct MenuDashboard: View {
                     model.range = item
                 } label: {
                         Text(verbatim: item.shortTitle)
-                            .font(PulseTheme.Font.micro)
+                            .font(PulseTheme.Font.microMedium)
                             .foregroundStyle(isSelected ? PulseTheme.Color.text : PulseTheme.Color.muted)
                             .padding(.horizontal, 6)
                             .padding(.vertical, 2)
@@ -227,7 +227,7 @@ struct MenuDashboard: View {
         return HStack(alignment: .bottom, spacing: 8) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(verbatim: activeLabel)
-                    .font(.system(size: 10, weight: .medium))
+                    .font(PulseTheme.Font.microMedium)
                     .foregroundStyle(PulseTheme.Color.muted)
                     .lineLimit(1)
 
@@ -246,7 +246,7 @@ struct MenuDashboard: View {
                         Text(verbatim: copied
                              ? String.localized("Copied")
                              : (hoveredPoint?.secondaryText ?? String.localized("\(TokenCount.short(totals.tokens)) tokens")))
-                            .font(.system(size: 10, weight: .medium))
+                            .font(PulseTheme.Font.microMedium)
                             .monospacedDigit()
                             .foregroundStyle(copied ? PulseTheme.Color.emeraldText : PulseTheme.Color.muted)
                             .lineLimit(1)
@@ -370,24 +370,24 @@ private struct CompactProviderBlock: View {
                     } else if let balance = usage.creditBalance {
                         HStack(spacing: 6) {
                             Text(verbatim: settings.label(for: account))
-                                .font(.system(size: 10.5, weight: .medium))
+                                .font(PulseTheme.Font.pill)
                                 .foregroundStyle(PulseTheme.Color.muted)
                                 .lineLimit(1)
                             Spacer(minLength: 4)
                             Text(verbatim: balance)
-                                .font(.system(size: 11, weight: .semibold))
+                                .font(PulseTheme.Font.captionSemibold)
                                 .monospacedDigit()
                                 .foregroundStyle(PulseTheme.Color.text)
                         }
                     } else {
                         HStack(spacing: 6) {
                             Text(verbatim: settings.label(for: account))
-                                .font(.system(size: 10.5, weight: .medium))
+                                .font(PulseTheme.Font.pill)
                                 .foregroundStyle(PulseTheme.Color.muted)
                                 .lineLimit(1)
                             Spacer(minLength: 4)
                             Text(localized: "No reading")
-                                .font(.system(size: 10))
+                                .font(PulseTheme.Font.micro)
                                 .foregroundStyle(PulseTheme.Color.subtle)
                                 .lineLimit(1)
                         }
@@ -419,7 +419,7 @@ private struct CompactProviderBlock: View {
 
         return HStack(alignment: .center, spacing: 6) {
             Text(verbatim: Self.shortWindowLabel(window))
-                .font(.system(size: 10.5, weight: .medium))
+                .font(PulseTheme.Font.pill)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .lineLimit(1)
                 .frame(width: labelColumnWidth, alignment: .leading)
@@ -433,7 +433,7 @@ private struct CompactProviderBlock: View {
             .frame(width: barWidth, height: settings.usageBarStyle == .segmented ? UsageBar.compactSegmentedHeight : UsageBar.compactContinuousHeight)
 
             Text(verbatim: percent)
-                .font(.system(size: 10.5, weight: .semibold))
+                .font(PulseTheme.Font.pillSemibold)
                 .monospacedDigit()
                 .foregroundStyle(pctColor)
                 .frame(width: percentWidth, alignment: .trailing)
@@ -442,7 +442,7 @@ private struct CompactProviderBlock: View {
 
             if let reset = Self.compactReset(window) {
                 Text(verbatim: reset)
-                    .font(.system(size: 9.5))
+                    .font(PulseTheme.Font.micro)
                     .monospacedDigit()
                     .foregroundStyle(PulseTheme.Color.subtle)
                     .lineLimit(1)

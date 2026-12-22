@@ -24,7 +24,7 @@ struct AccountUsageCard: View {
                     if isReading {
                         ProgressView().controlSize(.small)
                         Text(localized: "Reading…")
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                     }
                 }
@@ -52,7 +52,7 @@ struct AccountUsageCard: View {
                             String.localized("Account total"),
                             String.localized("\(TokenCount.short(credits.lifetimeTokens)) tokens")
                         )
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 12)
                     }
@@ -61,7 +61,7 @@ struct AccountUsageCard: View {
 
                 if ledger.hasPartialCounts {
                     Text(localized: "Counts may be incomplete.")
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .padding(.horizontal, 4)
                 }
@@ -80,7 +80,7 @@ struct AccountUsageCard: View {
 
                     if let tableNote {
                         Text(tableNote)
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                             .fixedSize(horizontal: false, vertical: true)
                             .padding(.horizontal, 4)
@@ -96,11 +96,11 @@ struct AccountUsageCard: View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             VStack(alignment: .leading, spacing: 3) {
                 Text(localized: "Limit reset credits")
-                    .font(.system(size: 13, weight: .semibold))
+                    .font(PulseTheme.Font.rowSemibold)
 
                 if let expiry = expiry(credits) {
                     Text(expiry)
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .foregroundStyle(PulseTheme.Color.muted)
                 }
             }
@@ -112,7 +112,7 @@ struct AccountUsageCard: View {
                     ? String.localized("1 available")
                     : String.localized("\("\(credits.availableResetCredits)") available")
             )
-            .font(.system(size: 12, weight: .medium))
+            .font(PulseTheme.Font.bodyMedium)
             .monospacedDigit()
             .foregroundStyle(credits.availableResetCredits > 0 ? .primary : .secondary)
         }
@@ -179,21 +179,21 @@ struct AccountUsageCard: View {
     private func figure(_ label: String, cost: Double?, tokens: Int) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(label)
-                .font(.system(size: 11))
+                .font(PulseTheme.Font.caption)
                 .foregroundStyle(PulseTheme.Color.muted)
 
             if ledger.origin == .localTranscripts || ledger.origin == .providerLogs {
                 Text(verbatim: cost.map { Self.money($0, currency: ledger.currency, isCharged: ledger.origin == .providerLogs) } ?? "—")
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(PulseTheme.Font.metric)
                     .monospacedDigit()
 
                 Text(String.localized("\(TokenCount.short(tokens)) tokens"))
-                    .font(.system(size: 11))
+                    .font(PulseTheme.Font.caption)
                     .foregroundStyle(PulseTheme.Color.muted)
                     .monospacedDigit()
             } else {
                 Text(String.localized("\(TokenCount.short(tokens)) tokens"))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(PulseTheme.Font.metric)
                     .monospacedDigit()
             }
         }
@@ -258,7 +258,7 @@ struct AccountUsageCard: View {
                 if showsSpeed { Text(localized: "Tokens/s") }
                 if showsWait { Text(localized: "First token") }
             }
-            .font(.system(size: 11))
+            .font(PulseTheme.Font.caption)
             .foregroundStyle(PulseTheme.Color.muted)
 
             SettingsRowDivider().gridCellColumns(columns)
@@ -273,7 +273,7 @@ struct AccountUsageCard: View {
                     if showsSpeed { cell(row.speed.map(Self.speed)) }
                     if showsWait { cell(row.firstToken.map(Self.seconds)) }
                 }
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
             }
 
             // The account's own rate, which is not the average of the lines
@@ -287,7 +287,7 @@ struct AccountUsageCard: View {
                     if showsSpeed { Text(verbatim: "") }
                     if showsWait { Text(verbatim: "") }
                 }
-                .font(.system(size: 12, weight: .semibold))
+                .font(PulseTheme.Font.bodySemibold)
             }
         }
         .padding(.horizontal, 16)
@@ -362,7 +362,7 @@ struct AccountUsageCard: View {
                 Text(String.localized("No published price for \(ledger.unpricedModels.joined(separator: ", ")), so those tokens are counted but not costed."))
             }
         }
-        .font(.system(size: 11))
+        .font(PulseTheme.Font.caption)
         .foregroundStyle(PulseTheme.Color.muted)
         .fixedSize(horizontal: false, vertical: true)
         .padding(.horizontal, 4)

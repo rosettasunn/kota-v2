@@ -136,7 +136,7 @@ struct TokenSpendView: View {
             // sub-view, and no control attached.
             if hasReadLimitations {
                 Text(localized: "Some compressed records could not be read.")
-                    .font(.system(size: 11))
+                    .font(PulseTheme.Font.caption)
                     .foregroundStyle(PulseTheme.Color.muted)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.horizontal, 4)
@@ -223,16 +223,16 @@ struct TokenSpendView: View {
             HStack(spacing: 7) {
                 PulseIcon(symbol: .chevronLeft, size: 12, color: PulseTheme.Color.muted)
                 Text(localized: "All agents")
-                    .font(.system(size: 12))
+                    .font(PulseTheme.Font.body)
                     .foregroundStyle(PulseTheme.Color.muted)
                 Text(verbatim: "/")
-                    .font(.system(size: 11))
+                    .font(PulseTheme.Font.caption)
                     .foregroundStyle(PulseTheme.Color.subtle)
                 Circle()
                     .fill(PulseTheme.Brand.color(for: agent))
                     .frame(width: 6, height: 6)
                 Text(agent.displayName)
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(PulseTheme.Font.bodySemibold)
                     .foregroundStyle(PulseTheme.Color.text)
             }
             .padding(.vertical, 4)
@@ -263,16 +263,16 @@ struct TokenSpendView: View {
             HStack(spacing: 7) {
                 PulseIcon(symbol: .chevronLeft, size: 12, color: PulseTheme.Color.muted)
                 Text(back)
-                    .font(.system(size: 12))
+                    .font(PulseTheme.Font.body)
                     .foregroundStyle(PulseTheme.Color.muted)
                 Text(verbatim: "/")
-                    .font(.system(size: 11))
+                    .font(PulseTheme.Font.caption)
                     .foregroundStyle(PulseTheme.Color.subtle)
                 Circle()
                     .fill(PulseTheme.Brand.color(forModel: name))
                     .frame(width: 6, height: 6)
                 Text(name)
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(PulseTheme.Font.bodySemibold)
                     .foregroundStyle(PulseTheme.Color.text)
             }
             .padding(.vertical, 4)
@@ -332,11 +332,11 @@ struct TokenSpendView: View {
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
                     if noPriceAtAll {
                         Text(localized: "Estimate unavailable")
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(PulseTheme.Font.display)
                             .foregroundStyle(PulseTheme.Color.muted)
                     } else {
                         Text(SpendFormat.money(summary.cost))
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(PulseTheme.Font.display)
                             .monospacedDigit()
 
                         if partialEstimate {
@@ -345,7 +345,7 @@ struct TokenSpendView: View {
                     }
 
                     Text(String.localized("\(TokenCount.short(summary.tokens)) tokens"))
-                        .font(.system(size: 12))
+                        .font(PulseTheme.Font.body)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .monospacedDigit()
                 }
@@ -361,7 +361,7 @@ struct TokenSpendView: View {
                         // The existing unavailable line, in place of a shape
                         // that would be only part of the day.
                         Text(localized: "Hourly detail unavailable.")
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                     }
                 } else if summary.days.count > 1 {
@@ -547,7 +547,7 @@ struct TokenSpendView: View {
                             )
                             .frame(maxWidth: .infinity, alignment: .trailing)
                         }
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .monospacedDigit()
                         .padding(.vertical, 5)
                     }
@@ -584,7 +584,7 @@ struct TokenSpendView: View {
                     PulseIcon(symbol: ascending ? .chevronUp : .chevronDown, size: 10)
                 }
             }
-            .font(.system(size: 10, weight: sort == column ? .semibold : .regular))
+            .font(sort == column ? PulseTheme.Font.microSemibold : PulseTheme.Font.micro)
             .foregroundStyle(sort == column ? .primary : .secondary)
             .frame(maxWidth: .infinity, alignment: column == .date ? .leading : .trailing)
             .contentShape(.rect)
@@ -671,7 +671,7 @@ struct TokenSpendView: View {
                             cost: month.tokens > 0 && month.unpricedTokens == month.tokens ? nil : month.cost,
                             unpriced: month.unpricedTokens
                         )
-                        .font(.system(size: 12))
+                        .font(PulseTheme.Font.body)
                     }
                 }
             }
@@ -832,7 +832,7 @@ struct TokenSpendView: View {
                                 .frame(width: 64, height: 6)
 
                             CostText(cost: project.estimatedCost, unpriced: project.unpricedTokens)
-                                .font(.system(size: 12))
+                                .font(PulseTheme.Font.body)
                                 .monospacedDigit()
                                 .lineLimit(1)
                                 .fixedSize(horizontal: true, vertical: false)
@@ -865,14 +865,14 @@ struct TokenSpendView: View {
                     ) {
                         HStack(spacing: 10) {
                             Text(String.localized("\(TokenCount.short(row.session.tokens)) tokens"))
-                                .font(.system(size: 11))
+                                .font(PulseTheme.Font.caption)
                                 .foregroundStyle(PulseTheme.Color.muted)
                                 .monospacedDigit()
                                 .lineLimit(1)
                                 .fixedSize(horizontal: true, vertical: false)
 
                             CostText(cost: row.session.estimatedCost, unpriced: row.session.unpricedTokens)
-                                .font(.system(size: 12))
+                                .font(PulseTheme.Font.body)
                                 .monospacedDigit()
                                 .lineLimit(1)
                                 .fixedSize(horizontal: true, vertical: false)
@@ -944,7 +944,7 @@ struct TokenSpendView: View {
                     .help(summary.unpricedModels.joined(separator: ", "))
             }
         }
-        .font(.system(size: 11))
+        .font(PulseTheme.Font.caption)
         .foregroundStyle(PulseTheme.Color.muted)
         .fixedSize(horizontal: false, vertical: true)
         .padding(.horizontal, 4)

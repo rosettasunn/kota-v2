@@ -83,7 +83,7 @@ private struct NativeSidebarRow<Icon: View>: View {
                     .frame(width: 18, height: 18)
 
                 Text(verbatim: title)
-                    .font(.system(size: 13, weight: isSelected ? .medium : .regular))
+                    .font(isSelected ? PulseTheme.Font.rowTitle : PulseTheme.Font.row)
                     .foregroundStyle(isSelected ? PulseTheme.Color.text : PulseTheme.Color.muted)
                     .lineLimit(1)
 

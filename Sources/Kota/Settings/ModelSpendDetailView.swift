@@ -50,26 +50,26 @@ struct ModelSpendDetailView: View {
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
                     if let cost = model.cost {
                         Text(SpendFormat.money(cost))
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(PulseTheme.Font.display)
                             .monospacedDigit()
                             .help(SpendFormat.moneyExact(cost))
 
                         Text(estimateLabel)
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                     } else {
                         // Nothing could be priced: no rate for any raw id, or
                         // the split the rates need was incomplete. A zero here
                         // would read as a measurement, and there was none.
                         Text(localized: "Estimate unavailable")
-                            .font(.system(size: 28, weight: .semibold))
+                            .font(PulseTheme.Font.display)
                             .foregroundStyle(PulseTheme.Color.muted)
                     }
                 }
 
                 HStack(alignment: .firstTextBaseline, spacing: 10) {
                     Text(String.localized("\(TokenCount.short(model.tokens)) tokens"))
-                        .font(.system(size: 12))
+                        .font(PulseTheme.Font.body)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .monospacedDigit()
                         .help(SpendFormat.tokens(model.tokens))
@@ -78,7 +78,7 @@ struct ModelSpendDetailView: View {
                     // told how much was left out rather than left to hover.
                     if model.cost != nil, model.unpricedTokens > 0 {
                         Text(String.localized("\(TokenCount.short(model.unpricedTokens)) tokens unpriced"))
-                            .font(.system(size: 11))
+                            .font(PulseTheme.Font.caption)
                             .foregroundStyle(PulseTheme.Color.muted)
                             .monospacedDigit()
                             .help(SpendFormat.tokens(model.unpricedTokens))
@@ -189,7 +189,7 @@ struct ModelSpendDetailView: View {
                             .frame(width: 64, height: 6)
 
                         CostText(cost: row.cost, unpriced: row.unpricedTokens)
-                            .font(.system(size: 12))
+                            .font(PulseTheme.Font.body)
                             .frame(width: 76, alignment: .trailing)
                     }
                 }
@@ -230,7 +230,7 @@ struct ModelSpendDetailView: View {
                                 cell(day, column: column)
                             }
                         }
-                        .font(.system(size: 11))
+                        .font(PulseTheme.Font.caption)
                         .monospacedDigit()
                         .padding(.vertical, 5)
                     }
@@ -267,7 +267,7 @@ struct ModelSpendDetailView: View {
                     PulseIcon(symbol: ascending ? .chevronUp : .chevronDown, size: 10)
                 }
             }
-            .font(.system(size: 10, weight: sort == column ? .semibold : .regular))
+            .font(sort == column ? PulseTheme.Font.microSemibold : PulseTheme.Font.micro)
             .foregroundStyle(sort == column ? .primary : .secondary)
             .frame(maxWidth: .infinity, alignment: column == .date ? .leading : .trailing)
             .contentShape(.rect)
@@ -344,7 +344,7 @@ struct ModelSpendDetailView: View {
                 Text(localized: "Some records use session report dates.")
             }
         }
-        .font(.system(size: 11))
+        .font(PulseTheme.Font.caption)
         .foregroundStyle(PulseTheme.Color.muted)
         .fixedSize(horizontal: false, vertical: true)
         .padding(.horizontal, 4)

@@ -103,7 +103,7 @@ struct SpendBarChart: View {
                     Spacer(minLength: 0)
                     Text(Self.shortDate(last.date))
                 }
-                .font(.system(size: 10))
+                .font(PulseTheme.Font.micro)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .monospacedDigit()
                 .accessibilityHidden(true)
@@ -178,7 +178,7 @@ struct HourProfile: View {
                 Spacer(minLength: 0)
                 Text(SpendFormat.hour(23))
             }
-            .font(.system(size: 10))
+            .font(PulseTheme.Font.micro)
             .foregroundStyle(PulseTheme.Color.muted)
             .monospacedDigit()
             .accessibilityHidden(true)
@@ -242,7 +242,7 @@ struct TokenKindBreakdown: View {
     private var unreported: some View {
         HStack(spacing: 10) {
             Text(String.localized("Not reported"))
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .lineLimit(1)
                 .fixedSize(horizontal: true, vertical: false)
@@ -259,7 +259,7 @@ struct TokenKindBreakdown: View {
                 .frame(width: 64, height: 6)
 
             Text(String.localized("\(TokenCount.short(row.tokens)) tokens"))
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .monospacedDigit()
                 // One line, always. Grouped by ten thousands
@@ -272,7 +272,7 @@ struct TokenKindBreakdown: View {
 
             if cost != nil {
                 CostText(cost: row.cost, unpriced: unpriced)
-                    .font(.system(size: 12))
+                    .font(PulseTheme.Font.body)
                     .frame(width: 76, alignment: .trailing)
             }
         }
@@ -328,7 +328,7 @@ struct SpendPartialNote: View {
             Text(verbatim: "*")
             Text(localized: "Excludes unpriced tokens.")
         }
-        .font(.system(size: 11))
+        .font(PulseTheme.Font.caption)
         .foregroundStyle(PulseTheme.Color.muted)
         .help(SpendFormat.unpriced(tokens))
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -389,10 +389,10 @@ struct SpendCaption: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 1) {
             Text(label)
-                .font(.system(size: 10))
+                .font(PulseTheme.Font.micro)
                 .foregroundStyle(PulseTheme.Color.muted)
             Text(value)
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
                 .monospacedDigit()
         }
     }
@@ -493,7 +493,7 @@ struct SpendPageFooter: View {
             Spacer(minLength: 8)
 
             Text(String.localized("\("\(current * pageSize + 1)")–\("\(min((current + 1) * pageSize, rows))") of \("\(rows)")"))
-                .font(.system(size: 11))
+                .font(PulseTheme.Font.caption)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .monospacedDigit()
 

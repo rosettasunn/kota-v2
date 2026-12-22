@@ -19,13 +19,23 @@ enum PulseTheme {
 
     /// Unified typography scale across popover and settings views.
     enum Font {
-        static let micro = SwiftUI.Font.system(size: 10, weight: .medium)
+        static let micro = SwiftUI.Font.system(size: 10)
+        static let microMedium = SwiftUI.Font.system(size: 10, weight: .medium)
+        static let microSemibold = SwiftUI.Font.system(size: 10, weight: .semibold)
+        static let pill = SwiftUI.Font.system(size: 10.5, weight: .medium)
+        static let pillSemibold = SwiftUI.Font.system(size: 10.5, weight: .semibold)
+        static let pillMono = SwiftUI.Font.system(size: 10.5, weight: .medium, design: .monospaced)
         static let caption = SwiftUI.Font.system(size: 11)
+        static let captionMono = SwiftUI.Font.system(size: 11, design: .monospaced)
+        static let captionSemibold = SwiftUI.Font.system(size: 11, weight: .semibold)
+        static let subtitle = SwiftUI.Font.system(size: 11.5)
         static let section = SwiftUI.Font.system(size: 11.5, weight: .medium)
         static let body = SwiftUI.Font.system(size: 12)
         static let bodyMedium = SwiftUI.Font.system(size: 12, weight: .medium)
         static let bodySemibold = SwiftUI.Font.system(size: 12, weight: .semibold)
+        static let row = SwiftUI.Font.system(size: 13)
         static let rowTitle = SwiftUI.Font.system(size: 13, weight: .medium)
+        static let rowSemibold = SwiftUI.Font.system(size: 13, weight: .semibold)
         static let paneTitle = SwiftUI.Font.system(size: 14.5, weight: .semibold)
         static let metric = SwiftUI.Font.system(size: 17, weight: .semibold)
         static let hero = SwiftUI.Font.system(size: 20, weight: .semibold)
@@ -271,11 +281,7 @@ struct StatusPill: View {
                     .frame(width: 5, height: 5)
             }
             Text(verbatim: text)
-                .font(
-                    mono
-                        ? .system(size: 10.5, weight: .medium, design: .monospaced)
-                        : .system(size: 10.5, weight: .medium)
-                )
+                .font(mono ? PulseTheme.Font.pillMono : PulseTheme.Font.pill)
                 .monospacedDigit()
                 .lineLimit(1)
         }
@@ -541,7 +547,7 @@ struct BarListRow: View {
                     .frame(width: 6, height: 6)
 
                 Text(verbatim: title)
-                    .font(.system(size: 12.5, weight: .medium))
+                    .font(PulseTheme.Font.bodyMedium)
                     .foregroundStyle(PulseTheme.Color.text)
                     .lineLimit(1)
                     .truncationMode(.tail)
@@ -550,14 +556,14 @@ struct BarListRow: View {
 
                 if let secondaryValue, !secondaryValue.isEmpty {
                     Text(verbatim: secondaryValue)
-                        .font(.system(size: 10.5))
+                        .font(PulseTheme.Font.micro)
                         .monospacedDigit()
                         .foregroundStyle(PulseTheme.Color.muted)
                         .lineLimit(1)
                 }
 
                 Text(verbatim: primaryValue)
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(PulseTheme.Font.bodySemibold)
                     .monospacedDigit()
                     .foregroundStyle(trailingAlert ? PulseTheme.Color.roseText : PulseTheme.Color.text)
                     .frame(minWidth: 44, alignment: .trailing)
@@ -612,7 +618,7 @@ struct QuotaMeterRow: View {
                 }
 
                 Text(verbatim: title)
-                    .font(.system(size: 12.5, weight: .medium))
+                    .font(PulseTheme.Font.bodyMedium)
                     .foregroundStyle(PulseTheme.Color.text)
                     .lineLimit(1)
 
@@ -620,13 +626,13 @@ struct QuotaMeterRow: View {
 
                 if let subtitle, !subtitle.isEmpty {
                     Text(verbatim: subtitle)
-                        .font(.system(size: 10.5))
+                        .font(PulseTheme.Font.micro)
                         .foregroundStyle(PulseTheme.Color.muted)
                         .lineLimit(1)
                 }
 
                 Text(verbatim: valueText)
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(PulseTheme.Font.bodySemibold)
                     .monospacedDigit()
                     .contentTransition(.numericText())
                     .foregroundStyle(valueColor)

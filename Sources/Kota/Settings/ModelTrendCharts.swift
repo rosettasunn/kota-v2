@@ -55,9 +55,9 @@ struct ModelTrendCharts: View {
         let isHourly = model.trendIsHourly
         return VStack(alignment: .leading, spacing: 8) {
             Text(title)
-                .font(.system(size: 13, weight: .semibold))
+                .font(PulseTheme.Font.rowSemibold)
             Text(verbatim: figure ?? " ")
-                .font(.system(size: 12))
+                .font(PulseTheme.Font.body)
                 .foregroundStyle(PulseTheme.Color.muted)
                 .monospacedDigit()
 
@@ -73,7 +73,7 @@ struct ModelTrendCharts: View {
                 .frame(height: 90)
             } else {
                 Text(localized: "Not enough data in this span.")
-                    .font(.system(size: 12))
+                    .font(PulseTheme.Font.body)
                     .foregroundStyle(PulseTheme.Color.muted)
                     .frame(maxWidth: .infinity, minHeight: 90)
             }
@@ -83,7 +83,7 @@ struct ModelTrendCharts: View {
                 Spacer(minLength: 0)
                 Text(verbatim: model.trend.last.map { label($0.start) } ?? "")
             }
-            .font(.system(size: 10))
+            .font(PulseTheme.Font.micro)
             .foregroundStyle(PulseTheme.Color.muted)
         }
         .padding(.horizontal, 16)
